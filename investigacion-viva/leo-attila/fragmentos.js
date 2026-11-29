@@ -774,6 +774,118 @@ export const passages = [
     "Tras sufrir en las Galias una derrota inesperada, Atila, enfurecido, se dirige a Italia, a la que sus habitantes, aterrorizados por el solo miedo, dejaron sin defensa."
   ],
   "note": "El manuscrito L transmite inspirata frente a insperata y carece de puntuación entre las dos entradas. El cronista representa la campaña italiana como continuación de la derrota gala; furiatus es una caracterización narrativa atribuida por el autor, no acceso a la interioridad de Atila. La crónica termina aquí, sin narrar la embajada de León, la retirada ni la muerte del rey. Su silencio no contradice automáticamente a las fuentes que sí relatan esos hechos. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-huns-before-attila",
+  "reference": "r031",
+  "period": "395–408 · Oriente e Italia",
+  "title": "Los hunos al servicio de los rivales de Roma",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 34, 52, 57 (Kötter–Scardino, 2017; numeración de capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452; contraste con Burgess (2001)",
+  "latin": [
+    "Rufinus Bosforitanus cum ad summam militiae pervenisset, praeferri sibi non ferens Stiliconem ab eodem interficitur Chunorum, quo fulciebatur, praesidio superato.",
+    "Multis ante vastatis urbibus Radagaisus occubuit. cuius in tres partes per diversos principes divisus exercitus aliquam repugnandi Romanis aperuit facultatem. insigni triumpho exercitum tertiae partis hostium circumactis Chunorum auxiliaribus Stilico usque ad internecionem delevit.",
+    "Inter alia multum rei publicae Stiliconis morte consultum est, qui saluti imperatoris tendebat insidias."
+  ],
+  "spanish": [
+    "Rufino del Bósforo, tras alcanzar la más alta posición de la milicia, no tolera que se prefiera a Estilicón antes que a él; este lo mata después de vencer la protección de los hunos en que se apoyaba.",
+    "Radagaiso murió después de haber devastado muchas ciudades. Su ejército, dividido en tres partes al mando de diversos jefes, ofreció a los romanos cierta posibilidad de resistir. En una victoria memorable, Estilicón, mediante una maniobra de los auxiliares hunos, aniquiló el ejército de una tercera parte de los enemigos.",
+    "Entre otras medidas, la muerte de Estilicón benefició mucho a la república, pues conspiraba contra la seguridad del emperador."
+  ],
+  "note": "La edición de Burgess conserva variantes ortográficas (preferri, Stillico, terciae); se sigue la forma de KFHist en los pasajes cotejados, con regularización gráfica menor. El relato atribuye a Estilicón responsabilidad por la muerte de Rufino, no prueba que lo matara personalmente. Los dos primeros testimonios muestran fuerzas hunas utilizadas por facciones romanas enfrentadas. El último revela el juicio desfavorable del cronista sobre Estilicón, que no debe confundirse con un hecho demostrado. La expresión circumactis auxiliaribus no permite precisar una maniobra táctica. Primera versión revisable; se normalizan las palabras partidas por la maquetación."
+},
+{
+  "id": "gallica452-western-collapse",
+  "reference": "r031",
+  "period": "406–418 · Occidente",
+  "title": "El quebranto de Roma y el precedente matrimonial de Placidia",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 61–65, 72–73, 77 (Kötter–Scardino, 2017; numeración de capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452; contraste con Burgess (2001)",
+  "latin": [
+    "Hac tempestate †prae valitudine† Romanorum vires funditus attenuatae.",
+    "Britanniae Saxonum incursione devastatae.",
+    "Galliarum partem Vandali atque Alani vastavere. quod reliquum fuerat, Constantinus tyrannus obsidebat.",
+    "Hispaniarum partem maximam Suevi occupavere.",
+    "Ipsa denique orbis caput Roma depraedationi Gothorum foedissime patuit.",
+    "Ingens in Galliis fames.",
+    "Aquitania Gothis tradita.",
+    "Placidia soror imperatoris diu captiva, postea etiam regis uxor, rege fraude sublato Constanti conubio sociatur."
+  ],
+  "spanish": [
+    "En aquel tiempo las fuerzas de los romanos quedaron profundamente debilitadas [causa expresada en un texto corrupto].",
+    "Las provincias británicas fueron devastadas por la incursión de los sajones.",
+    "Los vándalos y los alanos devastaron una parte de las Galias. Lo que quedaba estaba asediado por el usurpador Constantino.",
+    "Los suevos ocuparon la mayor parte de las Hispanias.",
+    "Por último, la propia Roma, cabeza del mundo, quedó vergonzosamente expuesta al saqueo de los godos.",
+    "Una gran hambruna en las Galias.",
+    "Aquitania es entregada a los godos.",
+    "Placidia, hermana del emperador, cautiva durante largo tiempo y luego esposa de un rey, una vez eliminado este mediante engaño, se une en matrimonio a Constancio."
+  ],
+  "note": "Las cruces de § 61 señalan corrupción textual; Mommsen propuso una restitución relativa a la superioridad numérica enemiga, que no se incorpora como texto seguro. Tyrannus es aquí el título deslegitimador de un rival imperial. El matrimonio de Gala Placidia con Ataúlfo, seguido por el de Constancio, ofrece un precedente de la relación entre parentesco dinástico y política, útil para comparar con la reclamación de Honoria, sin equiparar sus circunstancias. Primera versión revisable; se normalizan las palabras partidas por la maquetación."
+},
+{
+  "id": "gallica452-aetius-early",
+  "reference": "r031",
+  "period": "423–439 · Italia y Galia",
+  "title": "Aecio, los hunos y la restauración de Valentiniano",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 91–95, 99–103, 106, 108, 114 (Kötter–Scardino, 2017; numeración de capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452; contraste con Burgess (2001)",
+  "latin": [
+    "Honorius Ravenna defunctus.",
+    "Nullo iure debitum Iohannes ex primicerio notariorum regnum sumit.",
+    "Convulneratum multis cladibus reliquit imperium.",
+    "Theodosius annos XXVII.",
+    "Placidia ad Theodosium auxilia precatum mittit.",
+    "Iohanne ab exercitu Orientis victo et perempto Ravenna depraedatione vastata est.",
+    "Aëtius, Gaudenti comitis a militibus in Galliis occisi filius, cum Chunis Iohanni opem laturus Italiam ingreditur.",
+    "Valentinianus Romae imperator factus.",
+    "Arelas a Gothis per Aëtium liberatur.",
+    "Placidia tandem optato inlata regno.",
+    "Aëtius Iuthungorum gentem deleri intendit.",
+    "Vandali in Africam transfretantes ingentem lacerata omni provincia Romanis cladem dedere.",
+    "Germanus episcopus Altisiodori virtutibus et vitae districtione clarescit."
+  ],
+  "spanish": [
+    "Honorio muere en Rávena.",
+    "Juan, que había sido jefe de los notarios, toma un poder que no le correspondía por derecho alguno.",
+    "Dejó el Imperio herido por numerosas calamidades.",
+    "Teodosio, veintisiete años [encabezamiento].",
+    "Placidia envía una misión ante Teodosio para solicitar ayuda.",
+    "Vencido y muerto Juan por el ejército de Oriente, Rávena fue devastada por el saqueo.",
+    "Aecio, hijo del conde Gaudencio, muerto a manos de los soldados en las Galias, entra en Italia con los hunos para llevar ayuda a Juan.",
+    "Valentiniano es proclamado emperador en Roma.",
+    "Arlés es liberada de los godos por Aecio.",
+    "Finalmente Placidia accede al poder que deseaba.",
+    "Aecio se propone destruir al pueblo de los jutungos.",
+    "Los vándalos, al cruzar a África, devastaron toda la provincia e infligieron una gran derrota a los romanos.",
+    "Germán, obispo de Auxerre, destaca por sus virtudes y su rigor de vida."
+  ],
+  "note": "En §§ 92–93 la sucesión de frases no identifica inequívocamente el sujeto de reliquit; la traducción conserva esa ambigüedad. El paralelo entre nullo iure debitum (§ 92) y quasi iure debitam (§ 139) es particularmente sugerente: el cronista evalúa la legitimidad mediante el lenguaje del derecho. Aecio había recurrido a los hunos antes de convertirse en el principal militar de Valentiniano III. § 114 aporta el marco episcopal para la posterior Vita Germani de Constancio de Lyon. No se identifica al jefe del contingente huno de § 100. Primera versión revisable; se normalizan las palabras partidas por la maquetación."
+},
+{
+  "id": "gallica452-christological-crisis",
+  "reference": "r031",
+  "period": "428–450 · Constantinopla",
+  "title": "De Nestorio a Eutiques: la crisis doctrinal de Oriente",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 58, 135 (Kötter–Scardino, 2017; numeración de capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452; contraste con Burgess (2001)",
+  "latin": [
+    "Nestorius Constantinopolites episcopus ad haeresim, quae in Christo deum ab homine separat, avertitur.",
+    "Haeresis nefaria a quodam archimandrite commota, cui favorem praebens Theodosius obiit VII super XX annis in imperio exactis. cui Marcianus substituitur."
+  ],
+  "spanish": [
+    "Nestorio, obispo de Constantinopla, se desvía hacia una herejía que separa en Cristo a Dios del hombre.",
+    "Una herejía nefanda, suscitada por cierto archimandrita. Teodosio, que le prestaba su favor, murió después de veintisiete años en el poder. Marciano lo sucede."
+  ],
+  "note": "El texto de § 58 transmite una caracterización polémica de la doctrina de Nestorio; no una exposición neutral de su cristología. § 135 se distribuye entre columnas y presenta dificultades de transmisión, pero la edición de Kötter–Scardino conserva la secuencia de la muerte y sucesión imperial. Burgess imprime XL en lugar de XX, por tanto cuarenta y siete años en vez de veintisiete; el cómputo debe tratarse como variante, no como duración histórica incontrovertible. El archimandrita es identificable con Eutiques por el contexto, aunque no recibe nombre en la crónica. La acusación de favor imperial constituye un contrapunto para las cartas de León y Calcedonia. Primera versión revisable; se normalizan las palabras partidas por la maquetación."
 }
 ];
 
