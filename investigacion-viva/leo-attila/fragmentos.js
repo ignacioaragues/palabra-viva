@@ -1050,6 +1050,143 @@ export const passages = [
     "Durante el consulado de estos hombres, fue llevada a Constantinopla la cabeza de Dengizico, hijo de Atila, rey de los hunos."
   ],
   "note": "El relato atribuye la intervención de Genserico a las cartas de Eudoxia, a diferencia de la fórmula cautelosa de Hidacio. No constituye confirmación independiente de la intención de la emperatriz. León de 457–458 es el emperador León I, no el papa homónimo. El consenso episcopal descrito expresa la construcción de unidad doctrinal. La muerte del hijo de Atila en 469 permite cerrar el horizonte dinástico sin convertir el episodio en anticipación conocida por los personajes de 452. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-preface",
+  "reference": "r032",
+  "period": "Prólogo · siglo VI",
+  "title": "Una historia escrita desde Oriente",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, Praefatio (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Post mirandum opus quod a mundi fabrica usque in Constantinum principem Eusebius Caesariensis, huius saeculi originem tempora, annos, regna uirtutesque mortalium et uariarum artium repertores omniumque paene prouinciarum monumenta commemorans, Graeco edidit stilo, noster Hieronymus cuncta transtulit in Latinum et usque in Valentem Caesarem Romano adiecit eloquio. Igitur uterque huius operis auctor quinque milium et quingentorum septuaginta nouem annorum hunc mundum tunc fore miro computauit ingenio.",
+    "Ego uero uir clarissimus Marcellinus comes simplici dumtaxat computatione, Orientale tantum secutus imperium, per indictiones perque consules infra scriptos centum quadraginta annos, a septima uidelicet indictione et a consulatu Ausonii et Olybrii, quibus etiam consulibus Theodosius Magnus creatus est imperator, enumerans et usque in consulatu Magni indictione undecima colligens, eorundem auctorum operi subrogaui.",
+    "Itemque alios sedecim annos, a consulatu Iustini Augusti primo usque in consulatum Iustiniani Augusti quartum suffeci, id sunt simul anni centum quinquaginta sex, et meum rusticum opus subposui."
+  ],
+  "spanish": [
+    "Después de la admirable obra que Eusebio de Cesarea publicó en lengua griega desde la creación del mundo hasta el emperador Constantino, recordando el origen de este mundo, las épocas, los años, los reinos, las virtudes de los mortales, los inventores de diversas artes y los testimonios de casi todas las provincias, nuestro Jerónimo lo tradujo todo al latín y añadió en lengua romana cuanto llegaba hasta el César Valente. Ambos autores de esta obra calcularon con admirable ingenio que el mundo tenía entonces cinco mil quinientos setenta y nueve años.",
+    "Yo, en cambio, Marcelino, conde y varón clarísimo, mediante un cómputo sencillo y siguiendo únicamente el Imperio oriental, enumeré por las indicciones y los cónsules que se consignan a continuación ciento cuarenta años, desde la séptima indicción y el consulado de Ausonio y Olibrio, bajo los cuales también fue proclamado emperador Teodosio el Grande, hasta el consulado de Magno, en la undécima indicción, y los agregué a la obra de aquellos mismos autores.",
+    "Añadí asimismo otros dieciséis años, desde el primer consulado del augusto Justino hasta el cuarto del augusto Justiniano: son en total ciento cincuenta y seis años, y puse a continuación mi rústica obra."
+  ],
+  "note": "Vir clarissimus es una dignidad de la jerarquía tardorromana, no solo un elogio. La indicción es un ciclo fiscal y cronológico de quince años. La primera redacción llega a 518 y la ampliación a 534. Migne omite la autodenominación uir clarissimus Marcellinus comes. El programa Orientale tantum secutus imperium explica la asimetría de su información sobre 452: su silencio acerca de León no es una refutación del encuentro. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
+},
+{
+  "id": "marcellinus-theodosius-huns",
+  "reference": "r032",
+  "period": "379–406 · Oriente e Italia",
+  "title": "Teodosio y los primeros vínculos entre romanos y hunos",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 379.1–2; 395.3; 406.2–3 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Theodosius Hispanus Italicae diui Traiani ciuitatis a Gratiano Augusto apud Sirmium tricensimus nonus post Valentis interitum imperator creatus est XIIII kalendas Februarias, Orientalem dumtaxat rem publicam recturus, uir admodum religiosus et catholicae ecclesiae propagator omnibusque Orientalibus principibus praeponendus, nisi quod Marcianum tertium post se principem imitatorem habuerit.",
+    "Halanos, Hunnos, Gothos, gentes Scythicas magnis multisque proeliis uicit.",
+    "Arcadius et Honorius germani utrumque imperium diuisis tantum sedibus tenere coeperunt.",
+    "Radagaisus paganus et Scytha cum ducentis milibus suorum totam Italiam inundauit.",
+    "Huldin et Sarus Hunnorum Gothorumque reges Radagaisum continuo deuicerunt, ipsius capite amputato, captiuos eius singulis aureis distrahentes."
+  ],
+  "spanish": [
+    "Teodosio, hispano de Itálica, ciudad del divino Trajano, fue proclamado emperador por el augusto Graciano en Sirmio después de la muerte de Valente, como el trigésimo noveno emperador, el decimocuarto día antes de las calendas de febrero, para gobernar únicamente la república oriental. Era un hombre muy religioso y propagador de la Iglesia católica, digno de ser antepuesto a todos los emperadores orientales, salvo porque tuvo por imitador a Marciano, el tercer emperador después de él.",
+    "Venció en grandes y numerosos combates a los alanos, los hunos y los godos, pueblos escitas.",
+    "Los hermanos Arcadio y Honorio comenzaron a gobernar ambas partes del Imperio, divididas solamente sus sedes.",
+    "Radagaiso, pagano y escita, invadió toda Italia con doscientos mil de los suyos.",
+    "Uldin y Saro, reyes de los hunos y de los godos respectivamente, vencieron enseguida a Radagaiso y, una vez decapitado este, vendieron a sus cautivos por un áureo cada uno."
+  ],
+  "note": "La fecha romana de 379 corresponde al 19 de enero. La clasificación de hunos, alanos y godos como escitas pertenece al vocabulario etnográfico antiguo. La cifra de 406 no es un cómputo seguro. Marcelino destaca tanto la capacidad militar de los hunos como su colaboración con Roma antes de Atila. Divisis tantum sedibus subraya una concepción de continuidad imperial pese a la separación de cortes. El elogio retrospectivo de Marciano revela la perspectiva del cronista. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
+},
+{
+  "id": "marcellinus-dynasty",
+  "reference": "r032",
+  "period": "410–425 · Roma y Constantinopla",
+  "title": "Placidia, Pulqueria y la continuidad dinástica",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 410; 414.1–2; 419.1; 422.3–4; 424.1–3; 425.1–2 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Halaricus trepidam urbem Romam inuasit partemque eius cremauit incendio, sextoque die quam ingressus fuerat depraedata Vrbe egressus est, Placidia Honorii principis sorore abducta, quam postea Athaulfo propinquo suo tradidit uxorem.",
+    "Pulcheria Theodosii soror Augusta appellata est.",
+    "Valia rex Gothorum facta cum Honorio principe pace Placidiam sororem eius eidem uiduam reddidit.",
+    "Valentinianus iunior apud Rauennam patre Constantio et Placidia matre V nonas Iulias natus est.",
+    "Hunni Thraciam uastauerunt.",
+    "Persae cum Romanis pacem pepigere.",
+    "Placidia mater Valentiniani Augusta nuncupata est.",
+    "Valentinianus Caesar creatus Theodosii imperatoris Eudoxiam filiam sibimet desponsauit.",
+    "Iohannes regnum Occidentale Honorio defuncto inuasit.",
+    "Suprafatus Iohannes dolo potius Ardaburis et Asparis quam uirtute occiditur.",
+    "Valentinianus iunior apud Rauennam factus est imperator."
+  ],
+  "spanish": [
+    "Alarico invadió la aterrorizada ciudad de Roma, incendió parte de ella y, el sexto día desde su entrada, salió de la Urbe después de saquearla, llevándose a Placidia, hermana del emperador Honorio, a quien más tarde entregó como esposa a su pariente Ataúlfo.",
+    "Pulqueria, hermana de Teodosio, fue proclamada augusta.",
+    "Walia, rey de los godos, después de concertar la paz con el emperador Honorio, le devolvió a su hermana Placidia, ya viuda.",
+    "Valentiniano el Joven nació en Rávena, hijo de Constancio y Placidia, el quinto día antes de las nonas de julio.",
+    "Los hunos devastaron Tracia.",
+    "Los persas concertaron la paz con los romanos.",
+    "Placidia, madre de Valentiniano, fue llamada augusta.",
+    "Valentiniano, proclamado César, se prometió en matrimonio con Eudoxia, hija del emperador Teodosio.",
+    "Muerto Honorio, Juan se apoderó del poder imperial de Occidente.",
+    "El mencionado Juan es muerto más por el engaño de Ardaburio y Aspar que por su valor.",
+    "Valentiniano el Joven fue proclamado emperador en Rávena."
+  ],
+  "note": "Las fechas de algunos hechos divergen de la reconstrucción histórica moderna: el saqueo de 410 duró, según otras fuentes, tres días, y la proclamación de Valentiniano III como Augusto se sitúa en Roma. Se conserva lo que dice Marcelino. El nacimiento de Valentiniano corresponde al 3 de julio de 419. La secuencia permite comparar el papel dinástico de Placidia y Pulqueria con el conflicto posterior en torno a Honoria. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
+},
+{
+  "id": "marcellinus-nestorius-aetius",
+  "reference": "r032",
+  "period": "428–432 · Constantinopla y Occidente",
+  "title": "La autoridad romana en Éfeso y la rivalidad de Aecio",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 428.1; 430.2–3; 432.1–3 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Nestorius Antiochia natus, uir satis quidem eloquentiae, sapientiae uero parum, Constantinopolitanis ammodum adnitentibus ex presbytero episcopus ordinatus est.",
+    "Felix apud Rauennam occiditur.",
+    "Caelestinus Romanae arcis pontifex Nestorio prauitatis episcopo per epistulam suam datis eidem decem dierum indutiis uel paenitenti ueniam uel dissentienti damnationem denuntiat. Idem Nestorius ecclesiae Constantinopolitanae perfidus antistes, a quo et Nestoriana perfidia pullulauit, apud Ephesum ducentorum sanctorum patrum sententia in synodo condemnatus est, Caelestino Cyrillum Alexandriae ciuitatis episcopum pro tempore uicarium denuntiante. In locum Nestorii Maximianus episcopus subrogatus.",
+    "Romanae ecclesiae Xystus quadragensimus secundus episcopus ordinatus uixit annis octo.",
+    "Placidiae matris Valentiniani imperatoris instinctu ingens bellum inter Bonifatium et Aetium patricios gestum est.",
+    "Aetius longiore Bonifatii telo pridie sibimet praeparato Bonifatium congredientem uulnerauit inlaesus, tertioque mense Bonifatius uulnere quo sauciatus fuerat emoritur, Pelagiam uxorem suam ualde locupletem nulli alteri nisi Aetio nupturam fore exhortans."
+  ],
+  "spanish": [
+    "Nestorio, nacido en Antioquía, hombre de bastante elocuencia pero de poca sabiduría, fue ordenado obispo a partir del presbiterado gracias al gran empeño de los constantinopolitanos.",
+    "Félix es muerto en Rávena.",
+    "Celestino, pontífice de la fortaleza romana, concede mediante su carta al obispo Nestorio, a quien considera perverso, un plazo de diez días y le anuncia el perdón si se arrepiente o la condena si disiente. El mismo Nestorio, prelado infiel de la Iglesia de Constantinopla, de quien brotó la infidelidad nestoriana, fue condenado en el sínodo de Éfeso por sentencia de doscientos santos padres, habiendo designado Celestino como vicario suyo para aquella ocasión a Cirilo, obispo de Alejandría. En lugar de Nestorio fue puesto el obispo Maximiano.",
+    "Sixto, ordenado cuadragésimo segundo obispo de la Iglesia romana, vivió ocho años [de pontificado].",
+    "Por instigación de Placidia, madre del emperador Valentiniano, se libró una gran guerra entre los patricios Bonifacio y Aecio.",
+    "Aecio, sin resultar herido, hirió a Bonifacio cuando este trabó combate con él, con un arma más larga que la de Bonifacio, preparada para sí el día anterior. Al tercer mes Bonifacio murió de la herida recibida, exhortando a su esposa Pelagia, muy rica, a no casarse con otro que no fuera Aecio."
+  ],
+  "note": "Marcelino agrupa la condena de Éfeso, celebrada en 431, bajo el año 430. Romana arx y uicarius muestran cómo el cronista concibe la autoridad romana antes del pontificado de León; las expresiones de condena son su lenguaje confesional. La noticia del combate singular y el matrimonio de Pelagia es una tradición específica de Marcelino, que debe contrastarse con Hidacio y la crónica gala. No permite deducir automáticamente el carácter histórico de todos los detalles. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
+},
+{
+  "id": "marcellinus-leo-reception",
+  "reference": "r032",
+  "period": "459–467 · Oriente y Roma",
+  "title": "La recepción de Calcedonia y la autoría de las cartas de León",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 459; 461.1–2; 463; 466; 467.1 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Isaac Antiochenae ecclesiae presbyter scripsit Syro sermone multa praecipuaque aduersus Nestorianos et Eutychianos. Ruinam enim Antiochiae elego carmine planxit, quemammodum Ephrem diaconus Nicomediae lapsum.",
+    "Romanae ecclesiae Hilarus quadragensimus quartus pontifex factus uixit annos sex.",
+    "Maiorianus Caesar apud Dertonam iuxta fluuium qui Hira dicitur interemptus est. Locum eius Seuerus inuasit.",
+    "Prosper homo Aquitanicae regionis sermone scholasticus et adsertionibus neruosus multa composuisse dicitur. Epistulae quoque papae Leonis aduersus Eutychen de uera Christi incarnatione datae ab isto dictatae creduntur.",
+    "Theodoritus episcopus Cyri ciuitatis scripsit de incarnatione domini aduersus Eutychem presbyterum et Dioscorum Alexandriae episcopum, qui humanam in Christo carnem fuisse denegant.",
+    "Leo imperator Anthemium patricium Romam misit imperatoremque constituit."
+  ],
+  "spanish": [
+    "Isaac, presbítero de la Iglesia de Antioquía, escribió en lengua siríaca numerosas y excelentes obras contra los nestorianos y los eutiquianos. Lamentó en verso elegíaco la ruina de Antioquía, como el diácono Efrén había lamentado la caída de Nicomedia.",
+    "Hilario, nombrado cuadragésimo cuarto pontífice de la Iglesia romana, vivió seis años [de pontificado].",
+    "El César Mayoriano fue muerto en Dertona, junto al río llamado Hira. Severo se apoderó de su puesto.",
+    "Se dice que Próspero, hombre de la región de Aquitania, erudito en su expresión y vigoroso en sus afirmaciones, compuso muchas obras. También se cree que las cartas del papa León contra Eutiques acerca de la verdadera encarnación de Cristo fueron redactadas por él.",
+    "Teodoreto, obispo de la ciudad de Ciro, escribió acerca de la encarnación del Señor contra el presbítero Eutiques y Dióscoro, obispo de Alejandría, quienes, según esta caracterización, niegan que hubiera carne humana en Cristo.",
+    "El emperador León envió a Roma al patricio Antemio y lo constituyó emperador."
+  ],
+  "note": "La atribución de las cartas de León a Próspero es de especial interés: dicitur y creduntur distinguen una tradición transmitida de una certeza documental. Dictatae puede aludir a la composición textual en el entorno de la cancillería, no a la ausencia de responsabilidad intelectual del papa. No se confunde a Hilario sucesor de León con Hilario de Arlés. El León de 467 es el emperador. La recepción de Calcedonia prolonga la controversia después de 452 y ayuda a contextualizar la voz pública del personaje sin presentar la atribución de autoría como conclusión firme. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
 }
 ];
 
