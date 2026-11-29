@@ -1,9 +1,10 @@
 // Inventario editorial de traducciones parciales del proyecto León / Atila.
 // No se confunde con el estado personal de lectura. Referencias r027–r054 del catálogo privado.
 export const completed = [
-  {id:'r030', title:'Hidacio · Chronicon', finished:15, coverage:'Selección pertinente cerrada en primera versión: prólogo 5 y 7; §§ 92–96, 98–101, 103, 107–108, 110–112, 116–117, 128, 133, 135, 145–154, 156–157, 159–167, 169–170, 173, 183–185, 216 (numeración CODOLGA). Incluye todas las menciones directas de Atila en el tramo central, contexto de Aecio y León, providencia, diplomacia y crisis imperial. Se excluyen noticias locales sin conexión directa. §§ 150 y 154 completos y unificados con CODOLGA. Queda la revisión crítica de las quince lecturas con Mommsen (1894) y Burgess (1993). Siguiente fuente: r031, Chronica Gallica a. 452.'}
+  {id:'r030', title:'Hidacio · Chronicon', finished:15, coverage:'Selección pertinente cerrada en primera versión: prólogo 5 y 7; §§ 92–96, 98–101, 103, 107–108, 110–112, 116–117, 128, 133, 135, 145–154, 156–157, 159–167, 169–170, 173, 183–185, 216 (numeración CODOLGA). Incluye todas las menciones directas de Atila en el tramo central, contexto de Aecio y León, providencia, diplomacia y crisis imperial. Se excluyen noticias locales sin conexión directa. §§ 150 y 154 completos y unificados con CODOLGA. Queda la revisión crítica de las quince lecturas con Mommsen (1894) y Burgess (1993). La fuente siguiente, r031, ya está en curso.'}
 ];
 export const inProgress = [
+  {id:'r031', title:'Chronica Gallica a. 452', finished:6, remaining:'Seis lecturas (27 capítulos o encabezamientos): §§ 109, 111–113, 115–124 (selección: 115–120, 122–124), 127–134, 136–141. Se cubren las menciones centrales de Rugila, Bleda y Atila, el ascenso de Aecio, los asentamientos y la primacía de León; §§ 139–141 incluyen el final de la crónica. Siguiente: revisar §§ 1–108 para completar antecedentes pertinentes de los hunos, Aecio y la crisis occidental; verificar § 135 incompleto en la tradición y cotejar con Mommsen/Burgess. Después cerrar r031 y pasar a r032.'},
   {id:'r027', title:'Prisco de Panio · embajada a Atila', finished:13,
    remaining:'La audiencia posterior con Atila; el diálogo con los embajadores occidentales y la hipótesis de una campaña persa; los banquetes, gestos y negociaciones ulteriores de la misión.'},
   {id:'r029', title:'Próspero de Aquitania · Chronicon', finished:2,
@@ -13,7 +14,6 @@ export const inProgress = [
 ];
 export const pending = [
   {id:'r028',priority:'alta',group:'Testimonios cercanos',author:'Prisco de Panio',title:'Fragmentos adicionales (Blockley)',focus:'Contrastar fragmentos complementarios y variantes; evitar duplicar la embajada ya traducida.'},
-  {id:'r031',priority:'media',group:'Testimonios cercanos',author:'Anónimo',title:'Chronica Gallica a. 452',focus:'Invasiones de la Galia y noticias de la guerra de 451.'},
   {id:'r032',priority:'media',group:'Testimonios cercanos',author:'Marcelino Comes',title:'Chronicon',focus:'Entradas orientales sobre Atila, la diplomacia y los emperadores.'},
   {id:'r033',priority:'alta',group:'Testimonios cercanos',author:'Sidonio Apolinar',title:'Carmina V y VII',focus:'Aecio, Avito, Mayoriano y retórica política sobre los hunos.'},
   {id:'r034',priority:'media',group:'Testimonios cercanos',author:'Sidonio Apolinar',title:'Epistulae',focus:'Cultura aristocrática y reconstrucción retrospectiva del poder romano.'},
