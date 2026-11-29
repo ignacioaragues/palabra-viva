@@ -886,6 +886,170 @@ export const passages = [
     "Una herejía nefanda, suscitada por cierto archimandrita. Teodosio, que le prestaba su favor, murió después de veintisiete años en el poder. Marciano lo sucede."
   ],
   "note": "El texto de § 58 transmite una caracterización polémica de la doctrina de Nestorio; no una exposición neutral de su cristología. § 135 se distribuye entre columnas y presenta dificultades de transmisión, pero la edición de Kötter–Scardino conserva la secuencia de la muerte y sucesión imperial. Burgess imprime XL en lugar de XX, por tanto cuarenta y siete años en vez de veintisiete; el cómputo debe tratarse como variante, no como duración histórica incontrovertible. El archimandrita es identificable con Eutiques por el contexto, aunque no recibe nombre en la crónica. La acusación de favor imperial constituye un contrapunto para las cartas de León y Calcedonia. Primera versión revisable; se normalizan las palabras partidas por la maquetación."
+},
+{
+  "id": "marcellinus-honoria",
+  "reference": "r032",
+  "period": "427–440 · Pannonia y las dos cortes",
+  "title": "Honoria y la política de la familia imperial",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 427.1; 434; 437; 439.3; 440.2 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Pannoniae, quae per quinquaginta annos ab Hunnis retinebantur, a Romanis receptae sunt.",
+    "Honoria Valentiniani imperatoris soror ab Eugenio procuratore suo stuprata concepit, palatioque expulsa Theodosio principi de Italia transmissa Attilanem contra Occidentalem rem publicam concitabat.",
+    "Valentinianus imperator Roma digressus ad copulandam sibi in matrimonium Eudoxiam Theodosii principis filiam, quam dudum desponsauerat, Constantinopolim aduenit eaque sibi nupta aput Thessalonicam Italiam repetens hiemauit.",
+    "Hoc tempore Ginsiricus rex Vandalorum Africae ciuitates Carthaginemque metropolim cum suis satellitibus occupauit X kalendas Nouembris.",
+    "Romanae ecclesiae Leo quadragensimus tertius papa creatus uixit annos uiginti unum."
+  ],
+  "spanish": [
+    "Las Panonias, que durante cincuenta años habían estado en poder de los hunos, fueron recuperadas por los romanos.",
+    "Honoria, hermana del emperador Valentiniano, quedó encinta tras mantener relaciones ilícitas con su administrador Eugenio. Expulsada de palacio y enviada desde Italia al emperador Teodosio, incitaba a Atila contra la república occidental.",
+    "El emperador Valentiniano partió de Roma y llegó a Constantinopla para unirse en matrimonio a Eudoxia, hija del emperador Teodosio, con quien se había prometido hacía tiempo. Tras casarse con ella, pasó el invierno en Tesalónica cuando regresaba a Italia.",
+    "En aquel tiempo Genserico, rey de los vándalos, ocupó con sus seguidores las ciudades de África y su metrópoli, Cartago, el décimo día antes de las calendas de noviembre.",
+    "León, nombrado cuadragésimo tercer papa de la Iglesia romana, vivió veintiún años [de pontificado]."
+  ],
+  "note": "La noticia de Honoria se coloca bajo 434, pero su relación con la reclamación de Atila suele situarse en torno a 450: no debe adoptarse la fecha del cronista sin discusión. Stuprata expresa la censura sexual romana; no permite establecer por sí sola consentimiento o coacción. La variante de algunos testigos recogida en Migne omite la mención expresa de Atila. Los cincuenta años de control huno de las Panonias son la afirmación del autor, no una cronología segura. Para la obra, estas noticias vinculan parentesco, derecho dinástico y diplomacia. La toma de Cartago se fecha el 23 de octubre de 439 en el texto. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-bleda",
+  "reference": "r032",
+  "period": "441–445 · Ilírico y Tracia",
+  "title": "Bleda y Atila ante el Imperio oriental",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 441.1–3; 442.1–2; 445.1 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Persae, Saraceni, Tzanni, Isauri, Hunni finibus suis egressi Romanorum sola uastarunt. Missi sunt contra hos Anatolius et Aspar magistri militiae pacemque cum his unius anni fecerunt.",
+    "Iohannes natione Vandalus magisterque militiae Arnigiscli fraude in Thracia interemptus est.",
+    "Hunnorum reges numerosis suorum cum milibus Illyricum irruerunt; Naisum, Singidunum aliasque ciuitates oppidaque Illyrici plurima exciderunt.",
+    "Stella quae crinita dicitur per plurimum tempus ardens apparuit.",
+    "Bleda et Attila fratres multarumque gentium reges Illyricum Thraciamque depopulati sunt.",
+    "Bleda rex Hunnorum Attilae fratris sui insidiis interimitur."
+  ],
+  "spanish": [
+    "Persas, sarracenos, tzanos, isaurios y hunos salieron de sus territorios y devastaron tierras romanas. Contra ellos fueron enviados los maestres de la milicia Anatolio y Aspar, quienes concertaron con ellos una paz de un año.",
+    "Juan, vándalo de origen y maestre de la milicia, murió en Tracia por la traición de Arnegisclo.",
+    "Los reyes de los hunos irrumpieron en Ilírico con numerosos miles de los suyos; destruyeron Naíso, Singiduno y muchísimas otras ciudades y poblaciones de Ilírico.",
+    "Una estrella de las que se llaman cabelludas apareció resplandeciente durante mucho tiempo.",
+    "Los hermanos Bleda y Atila, reyes de muchos pueblos, devastaron Ilírico y Tracia.",
+    "Bleda, rey de los hunos, muere por las asechanzas de su hermano Atila."
+  ],
+  "note": "Multarum gentium reges expresa una autoridad sobre múltiples pueblos, no necesariamente una administración uniforme. La paz de 441 aparece en una noticia que agrupa conflictos distintos; no conviene inferir un tratado único con todos los grupos. La crónica atribuye la muerte de Bleda a Atila sin precisar circunstancias. La grafía Singidunum de Mommsen contrasta con Singidinum en Migne. El cometa y la guerra son noticias contiguas, pero Marcelino no establece entre ellas una relación causal. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-earthquake-war",
+  "reference": "r032",
+  "period": "446–448 · Constantinopla y los Balcanes",
+  "title": "La crisis oriental: hambre, terremoto y guerra",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 446.1; 447.1–5; 448.2–3 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "His consulibus magna fames Constantinopolim inuasit, pestisque ilico subsecuta.",
+    "Ingenti terrae motu per loca uaria inminente plurimi urbis augustae muri recenti adhuc reaedificatione constructi cum quinquaginta septem turribus corruerunt. Saxa quoque ingentia in foro Tauri dudum super sese in aedificio posita statuaeque plurimae sine ullius uidelicet laesione collapsae sunt, plurimis nihilominus ciuitatibus conlapsis; fames et aerum pestifer odor multa milia hominum iumentorumque deleuit.",
+    "Ingens bellum et priore maius per Attilam regem nostris inflictum paene totam Europam excisis inuasisque ciuitatibus atque castellis conrasit.",
+    "Eodem anno urbis augustae muri olim terrae motu conlapsi intra tres menses Constantino praefecto praetorio operam dante reaedificati sunt.",
+    "Attila rex usque ad Thermopolim infestus aduenit.",
+    "Arnigisclus magister militiae in ripense Dacia iuxta Vtum amnem ab Attila rege uiriliter pugnans plurimis hostium interemptis occisus est.",
+    "Vtramque porticum Troadensem turresque portarum utrasque ignis subitus exussit; qua ruina continuo repurgata Antiochus praefectus praetorio in pristinam erexit speciem:",
+    "legatis Attilae a Theodosio depectas olim pecunias flagitantibus."
+  ],
+  "spanish": [
+    "Durante el consulado de estos hombres, una gran hambruna se apoderó de Constantinopla, a la que siguió inmediatamente una epidemia.",
+    "Al producirse un enorme terremoto en diversos lugares, se derrumbaron grandes tramos de las murallas de la ciudad augusta, construidos en una reconstrucción todavía reciente, junto con cincuenta y siete torres. También cayeron los grandes bloques de piedra que desde hacía tiempo formaban un edificio en el foro de Tauro y numerosas estatuas, al parecer sin herir a nadie. No obstante, muchísimas ciudades se derrumbaron; el hambre y el aire pestilente acabaron con miles de personas y animales de carga.",
+    "Una guerra inmensa, mayor que la anterior, infligida a los nuestros por el rey Atila, arrasó casi toda Europa con la destrucción y ocupación de ciudades y fortalezas.",
+    "Aquel mismo año las murallas de la ciudad augusta, derrumbadas anteriormente por el terremoto, fueron reconstruidas en tres meses gracias a los esfuerzos del prefecto del pretorio Constantino.",
+    "El rey Atila avanzó amenazador hasta Termópolis.",
+    "El maestre de la milicia Arnegisclo murió a manos del rey Atila en la Dacia Ripense, junto al río Uto, mientras combatía valerosamente y daba muerte a numerosos enemigos.",
+    "Un incendio repentino consumió ambos pórticos de la Tróade y las dos torres de las puertas; retirados enseguida los escombros, el prefecto del pretorio Antíoco los restituyó a su aspecto anterior,",
+    "mientras los embajadores de Atila exigían a Teodosio las sumas de dinero pactadas anteriormente."
+  ],
+  "note": "Nostris revela la perspectiva romana oriental de Marcelino. Europa se usa en el marco geográfico tardoantiguo y no debe interpretarse como el continente moderno en su totalidad. La reconstrucción demuestra capacidad administrativa en medio de la crisis, sin probar que el terremoto motivase la campaña. Depectas (Mommsen) frente a despectas/depactas (Migne y variantes): se traduce como cantidades acordadas. El contraste entre obras públicas y exigencias diplomáticas puede servir de antecedente dramático para discutir el precio de la paz. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-leo-marcian",
+  "reference": "r032",
+  "period": "449–453 · Constantinopla y Calcedonia",
+  "title": "León, Marciano y la restauración de la ortodoxia",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 449.2; 450.1–3; 451; 453.5 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Flauianus episcopus in secunda aput Ephesum synodo ui Dioscori Alexandriae episcopi et Saturnini spadonis in Epipam exulatus est.",
+    "Theodosius imperator uiuendi finem fecit; regnauit post mortem Arcadii patris sui annos XLII.",
+    "Loco eius Marcianus imperium adeptus est.",
+    "Chrysafius eunuchus Pulcheriae Theodosii sororis nutu sua cum auaritia interemptus est.",
+    "Leone pontifice sedem beati Petri regente sexcentorum triginta patrum sancta et uniuersalis synodus contra Eutychetem nefandissimorum praesulem monachorum apud Chalcedonam in basilica sanctae Eufemiae firmata est; solus Dioscorus Alexandrinae ecclesiae episcopus dissensit statimque ab iisdem catholicis patribus sacerdotio abdicatus est.",
+    "Pulcheria Augusta Marciani principis uxor beati Laurentii atrium inimitabili opere consummauit beatumque uiuendi finem fecit."
+  ],
+  "spanish": [
+    "En el segundo sínodo de Éfeso, el obispo Flaviano fue desterrado a Epipa por la violencia de Dióscoro, obispo de Alejandría, y del eunuco Saturnino.",
+    "El emperador Teodosio llegó al término de su vida; reinó cuarenta y dos años después de la muerte de su padre Arcadio.",
+    "En su lugar, Marciano obtuvo el poder imperial.",
+    "El eunuco Crisafio fue muerto, junto con su avaricia, por orden de Pulqueria, hermana de Teodosio.",
+    "Siendo el pontífice León quien regía la sede de san Pedro, se ratificó en Calcedonia, en la basílica de santa Eufemia, el santo y universal sínodo de seiscientos treinta padres contra Eutiques, superior de unos monjes abominables. Solo Dióscoro, obispo de la Iglesia alejandrina, disintió, y fue inmediatamente depuesto del sacerdocio por aquellos mismos padres católicos.",
+    "La augusta Pulqueria, esposa del emperador Marciano, terminó con factura inigualable el atrio de san Lorenzo y llegó a un dichoso fin de su vida."
+  ],
+  "note": "El autor escribe en el siglo VI y adopta una posición calcedonense explícita. Solus y la cifra de padres forman parte de esa representación retrospectiva y no constituyen por sí solos un registro exhaustivo de los votos. La ironía sua cum auaritia concentra una valoración moral de Crisafio. El pasaje de Calcedonia atribuye un papel rector a León sin afirmar su presencia física. Para la obra conviene distinguir el prestigio doctrinal de 451 de las facultades diplomáticas de 452. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-attila-aetius",
+  "reference": "r032",
+  "period": "452–455 · Italia",
+  "title": "Aquilea y las muertes de Atila y Aecio",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 452.1–3; 454.1–2 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Marcianus Augustus suis statuit decretis, ut hi qui consules fieri cupiebant nihil aeris in populum spargerent, sed statutam pecuniam ad reparandum urbis aquae ductum dependerent.",
+    "Hoc tempore tres magni lapides e caelo in Thracia ceciderunt.",
+    "Aquileia ciuitas ab Attila Hunnorum rege excisa est.",
+    "Attila rex Hunnorum Europae orbator prouinciae noctu mulieris manu cultroque confoditur. Quidam uero sanguinis reiectione necatum perhibent.",
+    "Aetius magna Occidentalis rei publicae salus et regi Attilae terror a Valentiniano imperatore cum Boethio amico in palatio trucidatur, atque cum ipso Hesperium cecidit regnum nec hactenus ualuit releuari."
+  ],
+  "spanish": [
+    "El augusto Marciano dispuso mediante sus decretos que quienes deseaban ser cónsules no arrojaran dinero de bronce al pueblo, sino que desembolsaran la suma establecida para reparar el acueducto de la ciudad.",
+    "En aquel tiempo cayeron del cielo tres grandes piedras en Tracia.",
+    "La ciudad de Aquilea fue destruida por Atila, rey de los hunos.",
+    "Atila, rey de los hunos y devastador de la provincia de Europa, muere apuñalado de noche por mano de una mujer. Algunos, sin embargo, afirman que murió por una hemorragia.",
+    "Aecio, gran salvación de la república occidental y terror del rey Atila, es asesinado en palacio por el emperador Valentiniano junto con su amigo Boecio. Con él cayó el reino de Occidente, que hasta ahora no ha logrado levantarse."
+  ],
+  "note": "La muerte de Atila aparece bajo el año 454, frente a 453 en la cronología generalmente aceptada. Marcelino transmite dos versiones incompatibles o no conciliadas de la muerte; no identifica a la mujer ni permite dar por probada su responsabilidad. Migne añade patricius tras Aetius y lee regis Attilae terror frente al dativo regi de Mommsen. Hesperium regnum expresa Occidente. El elogio de Aecio como salvación y terror debe leerse retrospectivamente, desde la crisis occidental posterior. La entrada de 452 solo registra Aquilea: no menciona el encuentro de León ni la retirada. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
+},
+{
+  "id": "marcellinus-aftermath",
+  "reference": "r032",
+  "period": "455–469 · Roma y Constantinopla",
+  "title": "Las consecuencias de la crisis y la memoria de los hunos",
+  "author": "Marcelino Comes",
+  "work": "Chronicon, a. 455.1–3; 457.1–2; 458; 469 (Mommsen, MGH AA XI, 1894)",
+  "source": "https://readancienttexts.com/marcellinus_comes/chronicon_mommsen_chronica_minora/1",
+  "sourceLabel": "Texto latino de Mommsen · Chronica minora II, transcripción digital",
+  "latin": [
+    "Valentinianus princeps dolo Maximi patricii, cuius etiam fraude Aetius perierat, in campo Martio per Optilam et Thraustilam Aetii satellites iam percusso Heraclio spadone truncatus est.",
+    "Idem Maximus inuasit imperium tertioque tyrannidis suae mense membratim Romae a Romanis discerptus est.",
+    "Gizericus rex Vandalorum, ab Eudoxia Valentiniani uxore epistulis inuitatus ex Africa Romam ingressus est eaque urbe rebus omnibus spoliata eandem Eudoxiam cum duabus filiabus secum rediens abduxit.",
+    "Marcianus imperator bonis principibus conparandus uitae spiritum amisit; imperauit annos sex menses sex. Leo eidem defuncto successit.",
+    "Cuius uoluntate Maiorianus aput Rauennam Caesar est ordinatus.",
+    "Leo imperator pro tomo Calchedonense per uniuersum orbem singulis orthodoxorum episcopis singulas consonantesque misit epistulas quo sibi quid de eodem tomo sentirent cuncti suis rescriptionibus indicarent. Horum omnium episcoporum ita conspirantes suscepit epistulas, ut eas putares uno tempore uniusque uiri eloquio fuisse dictatas.",
+    "His consulibus caput Denzicis Hunnorum regis Attilae filii Constantinopolim adlatum est."
+  ],
+  "spanish": [
+    "El emperador Valentiniano fue abatido en el Campo de Marte por Optila y Traustila, allegados de Aecio, mediante el engaño del patricio Máximo, por cuya intriga también había perecido Aecio, después de que fuera herido el eunuco Heraclio.",
+    "El mismo Máximo se apoderó del poder imperial y, en el tercer mes de su usurpación, fue despedazado en Roma por los romanos.",
+    "Genserico, rey de los vándalos, invitado por cartas de Eudoxia, esposa de Valentiniano, llegó desde África y entró en Roma. Despojada la ciudad de todos sus bienes, regresó llevándose a Eudoxia y a sus dos hijas.",
+    "El emperador Marciano, digno de ser comparado con los buenos príncipes, perdió el aliento vital; gobernó seis años y seis meses. León le sucedió tras su muerte.",
+    "Por voluntad de este, Mayoriano fue nombrado César en Rávena.",
+    "El emperador León envió por todo el mundo, en defensa del tomo calcedonense, cartas individuales y concordantes a cada uno de los obispos ortodoxos, para que todos le manifestaran en sus respuestas qué pensaban del mismo tomo. Recibió las cartas de todos aquellos obispos tan acordes entre sí que se habría creído que habían sido dictadas al mismo tiempo y con la elocuencia de un solo hombre.",
+    "Durante el consulado de estos hombres, fue llevada a Constantinopla la cabeza de Dengizico, hijo de Atila, rey de los hunos."
+  ],
+  "note": "El relato atribuye la intervención de Genserico a las cartas de Eudoxia, a diferencia de la fórmula cautelosa de Hidacio. No constituye confirmación independiente de la intención de la emperatriz. León de 457–458 es el emperador León I, no el papa homónimo. El consenso episcopal descrito expresa la construcción de unidad doctrinal. La muerte del hijo de Atila en 469 permite cerrar el horizonte dinástico sin convertir el episodio en anticipación conocida por los personajes de 452. Primera versión revisable; texto latino cotejado selectivamente con la transcripción de la edición de Migne en Wikisource (https://la.wikisource.org/wiki/Chronicon_(Marcellinus)). La puntuación se normaliza mínimamente."
 }
 ];
 
