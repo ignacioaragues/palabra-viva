@@ -630,6 +630,150 @@ export const passages = [
     "Desde entonces, elegido sin merecerlo para el oficio episcopal, no ignorante de las tribulaciones de estos tiempos miserables ni de las estrecheces en que se halla encerrado el Imperio romano, añadimos los últimos términos de su ruina. Y, lo que resulta más doloroso, en Gallaecia, extremo del mundo entero, consignamos ya el estado deforme del orden eclesiástico por nombramientos indiscriminados, la desaparición de la libertad honrada y el ocaso de casi toda la religión en cuanto a la disciplina divina, en medio de la confusión de pueblos injustos que dominan con furor. Dejamos a la posteridad completar estos hechos según los tiempos en que se encuentre."
   ],
   "note": "La sintaxis de metas subdidimus ruituras y del período final es difícil; la versión conserva el sentido general sin pretender resolver todas las dificultades textuales. El autor distingue lectura, información transmitida y experiencia propia. La autodepreciación episcopal y la interpretación moral de la crisis pertenecen a su voz, no necesariamente a la de León. Es un pasaje metodológico para calibrar el valor de las noticias remotas sobre Italia. Traducción propia revisable; pendiente de cotejo con el aparato crítico de Burgess (1993)."
+},
+{
+  "id": "gallica452-aetius-rugila",
+  "reference": "r031",
+  "period": "432–434 · Roma y los hunos",
+  "title": "Aecio encuentra apoyo entre los hunos",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 109, 111–113, 115–116 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Consulatu Aëtius edito Bonifatium, qui ab regina accitus ex Africa fuerat, declinans ad munitiora concedit.",
+    "Bonifatius certamine contra Aëtium habito percussus victor quidem, sed moriturus abscedit.",
+    "Cum ad Chunorum gentem, cui tunc Rugila praeerat, post proelium se Aëtius contulisset, impetrato auxilio ad Romanum solum regreditur.",
+    "Gothi ad ferendum auxilium a Romanis acciti.",
+    "Aëtius in gratiam receptus.",
+    "Rugila rex Chunorum, cum quo pax firmata est, moritur; cui Bleda succedit."
+  ],
+  "spanish": [
+    "Después de ejercer el consulado, Aecio, evitando a Bonifacio, a quien la emperatriz había llamado de África, se retira a lugares más fortificados.",
+    "Herido en el enfrentamiento con Aecio, Bonifacio se retira vencedor, pero condenado a morir.",
+    "Después de la batalla, Aecio se había refugiado entre el pueblo de los hunos, al que entonces gobernaba Rugila; obtenida su ayuda, regresa a territorio romano.",
+    "Los romanos llaman a los godos para que les presten ayuda.",
+    "Aecio es readmitido en el favor imperial.",
+    "Muere Rugila, rey de los hunos, con quien se había consolidado la paz; le sucede Bleda."
+  ],
+  "note": "Selección discontinua. El editor conserva concedit, enmienda de Mommsen frente a concidit y conscendit de los testigos. Rugila figura en varios manuscritos como regula; no es un título latino sino el nombre del rey. El cronista nombra solo a Bleda como sucesor: su silencio sobre Atila no excluye una corregencia. Para la obra interesa el antecedente de dependencia política de Aecio respecto de los hunos, distinto de la coalición que posteriormente se enfrentó a Atila. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-gaul-settlements",
+  "reference": "r031",
+  "period": "435–443 · Galia",
+  "title": "Rebelión, tierras y pactos en las Galias",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 117–119, 123–124, 127–128 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Gallia ulterior Tibattonem principem rebellionis secuta a Romana societate discessit, a quo tracto initio omnia paene Galliarum servitia in Bacaudam conspiravere.",
+    "Bellum contra Burgundionum gentem memorabile exarsit, quo universa paene gens cum rege per Aëtium deleta.",
+    "Capto Tibattone et ceteris seditionis partim principibus vinctis, partim necatis Bacaudarum commotio conquiescit.",
+    "Pacatis motibus Galliarum Aëtius ad Italiam regreditur.",
+    "Deserta Valentinae urbis rura Alanis, quibus Sambida praeerat, partienda traduntur.",
+    "Alani, quibus terrae Galliae ulterioris cum incolis dividendae a patricio Aëtio traditae fuerant, resistentes armis subigunt et expulsis dominis terrae possessionem vi adipiscuntur.",
+    "Sapaudia Burgundionum reliquiis datur cum indigenis dividenda."
+  ],
+  "spanish": [
+    "La Galia ulterior, siguiendo a Tibatón, jefe de la rebelión, se apartó de la comunidad romana. A partir de aquel comienzo, casi toda la población servil de las Galias se concertó en la bagauda.",
+    "Estalló una guerra memorable contra el pueblo burgundio, en la que casi todo ese pueblo, junto con su rey, fue destruido por Aecio.",
+    "Capturado Tibatón y apresados unos y muertos otros de los demás cabecillas de la sedición, cesa la agitación de los bagaudas.",
+    "Apaciguadas las revueltas de las Galias, Aecio regresa a Italia.",
+    "Los campos desiertos de la ciudad de Valence son entregados a los alanos, gobernados por Sambida, para que los repartan.",
+    "Los alanos, a quienes el patricio Aecio había entregado tierras de la Galia ulterior para compartirlas con sus habitantes, someten por las armas a quienes se resisten y, expulsados los propietarios, se apoderan de las tierras por la fuerza.",
+    "Se concede Sapaudia a los supervivientes burgundios para que la compartan con los habitantes originarios."
+  ],
+  "note": "La categoría servitia es la mirada social del cronista, no una descripción neutral de todos los bagaudas. La grafía Tibattone se apoya en la corrección de Mommsen de Battone. Sapaudia no equivale sin más a la Saboya moderna; el ámbito preciso del asentamiento es discutido. Estos pasajes distinguen acuerdos de asentamiento, coerción y rebelión, y permiten evitar la imagen de un Occidente dividido en dos bloques homogéneos. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-leo-hilary",
+  "reference": "r031",
+  "period": "Década de 440 · Roma y Galia",
+  "title": "León y el prestigio episcopal en la crónica gala",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 120, 122, 134 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Theodosianus liber omnium legum legitimorum principum in unum collatarum hoc primum anno editus.",
+    "Ecclesiae Romanae XL Leo suscepit principatum.",
+    "Eucherius Lugdunensis episcopus et Hilarius Arelatensis egregiam vitam morte consummant."
+  ],
+  "spanish": [
+    "Este año se publicó por primera vez el libro Teodosiano, que reúne en uno todas las leyes de los emperadores legítimos.",
+    "León asumió la primacía de la Iglesia romana, como su cuadragésimo [obispo].",
+    "Euquerio, obispo de Lyon, e Hilario de Arlés culminan con su muerte una vida insigne."
+  ],
+  "note": "El numeral XL pertenece a la enumeración del cronista y no coincide con todos los catálogos pontificios. Principatus expresa aquí la posición rectora de León; no basta para establecer el alcance jurídico de su jurisdicción. La grafía Arelatensis es una restitución frente a las formas corruptas de varios manuscritos. El elogio de Hilario resulta notable junto a su conocido conflicto jurisdiccional con León: la crónica no narra ese conflicto en este lugar. La noticia del código imperial sirve de contrapunto institucional. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-eastern-crisis",
+  "reference": "r031",
+  "period": "Década de 440 · África, Tracia y Oriente",
+  "title": "La ascensión de Atila y el abandono de Oriente",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 129–133 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Carthago a Vandalis capta cum omni simul Africa lacrimabili clade et damno imperii Romani potentiam deiecit. ex hoc quippe a Vandalis possidetur.",
+    "Thracia Chunorum incursione concutitur.",
+    "Bleda Chunorum rex Attilae fratris fraude percutitur. cui ipse succedit.",
+    "Nova iterum Orienti consurgit ruina, qua LXX non minus civitates Chunorum depraedatione vastatae, cum nulla ab Occidentalibus ferrentur auxilia.",
+    "Eudoxius arte medicus, pravi sed exercitati ingenii, in Bacauda id temporis mota delatus ad Chunos confugit."
+  ],
+  "spanish": [
+    "La toma de Cartago por los vándalos, junto con la de toda África, abatió el poder del Imperio romano con una derrota y una pérdida lamentables. Desde entonces, en efecto, África está en poder de los vándalos.",
+    "Tracia es sacudida por una incursión de los hunos.",
+    "Bleda, rey de los hunos, es abatido mediante la traición de su hermano Atila. Este mismo le sucede.",
+    "De nuevo se cierne sobre Oriente una catástrofe: no menos de setenta ciudades son devastadas por los saqueos de los hunos, sin que los occidentales les presten ayuda alguna.",
+    "Eudoxio, médico de profesión, de ingenio perverso pero cultivado, denunciado en la revuelta de los bagaudas de aquel tiempo, huye al territorio de los hunos."
+  ],
+  "note": "Fraude atribuye al hermano una acción engañosa; no permite reconstruir las circunstancias de la muerte de Bleda. La afirmación sobre toda África es una generalización del cronista. La referencia a la falta de ayuda occidental es una valoración política decisiva para comparar las perspectivas gala y romana. El caso de Eudoxio prueba que el territorio huno podía concebirse como lugar de refugio; no demuestra que el médico fuese consejero personal de Atila. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-honoria-gaul",
+  "reference": "r031",
+  "period": "450–451 · Occidente",
+  "title": "La reclamación matrimonial y la derrota de Atila",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 136–139 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Placidia quoque inreprehensibilem post conversionem vitam hoc anno explevit filio XXV annum in imperio consummante.",
+    "Valentinianus et Marcianus.",
+    "Hac tempestate valde miserabilis rei publicae status apparuit, cum ne una quidem sit absque barbaro cultore provincia et infanda Arrianorum haeresis, quae se nationibus barbaris miscuit, catholicae nomen fidei toto orbe infusa praesumat.",
+    "Attila Gallias ingressus quasi iure debitam poscit uxorem. ubi gravi clade inflicta et accepta ad propria concedit."
+  ],
+  "spanish": [
+    "También Placidia concluyó este año una vida irreprochable desde su conversión, mientras su hijo cumplía el vigésimo quinto año en el poder.",
+    "Valentiniano y Marciano.",
+    "En aquel tiempo se hizo manifiesto el estado sumamente lamentable de la república: no había una sola provincia sin pobladores bárbaros, y la nefanda herejía de los arrianos, mezclada con los pueblos bárbaros y extendida por todo el mundo, se arrogaba el nombre de la fe católica.",
+    "Atila, tras entrar en las Galias, reclama una esposa como si le correspondiera por derecho. Allí, después de infligir y sufrir una grave derrota, se retira a sus propios dominios."
+  ],
+  "note": "§ 137 es un encabezamiento de reinados. El aparato registra conversationem en ediciones anteriores frente a conversionem, y omisión de fidei en L y Mommsen; se sigue la lectura del texto crítico. En § 139 concedit presenta la variante recedit en ediciones antiguas. Quasi marca distancia del cronista ante la pretensión jurídica de Atila; la esposa no es nombrada aquí, aunque la tradición la identifica con Honoria. La fórmula inflicta et accepta reconoce el perjuicio de ambas partes. Es una voz gala confesional, no un juicio neutral sobre la población del Imperio. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
+},
+{
+  "id": "gallica452-italy",
+  "reference": "r031",
+  "period": "452 · Italia",
+  "title": "La campaña italiana en el final de la crónica",
+  "author": "Anónimo de la crónica gala de 452",
+  "work": "Chronica Gallica a. 452, §§ 140–141 (Kötter–Scardino, 2017; numeración de los capítulos)",
+  "source": "https://kfhist.awk.nrw.de/text/G7/text",
+  "sourceLabel": "KFHist · Gallische Chronik von 452, texto crítico y aparato",
+  "latin": [
+    "Plurima hoc anno signa apparuerunt.",
+    "Insperata in Galliis clade accepta furiatus Attila Italiam petit, quam incolae metu solo territi praesidio nudavere."
+  ],
+  "spanish": [
+    "Este año aparecieron muchísimas señales.",
+    "Tras sufrir en las Galias una derrota inesperada, Atila, enfurecido, se dirige a Italia, a la que sus habitantes, aterrorizados por el solo miedo, dejaron sin defensa."
+  ],
+  "note": "El manuscrito L transmite inspirata frente a insperata y carece de puntuación entre las dos entradas. El cronista representa la campaña italiana como continuación de la derrota gala; furiatus es una caracterización narrativa atribuida por el autor, no acceso a la interioridad de Atila. La crónica termina aquí, sin narrar la embajada de León, la retirada ni la muerte del rey. Su silencio no contradice automáticamente a las fuentes que sí relatan esos hechos. Traducción propia de los pasajes antiguos; se han unido las palabras partidas por la maquetación y omitido las marcas de aparato en el cuerpo del texto. Primera versión revisable."
 }
 ];
 
