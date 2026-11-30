@@ -1323,6 +1323,129 @@ export const passages = [
     "Ya levantabas el campamento, rodeado de miles bajo diversas enseñas. Un solo pueblo niega obediencia: hace poco trajo del Danubio un contingente indómito, más feroz que de costumbre porque las guerras lo han dejado sin señores. Tuldila suscita en ese pueblo orgulloso una ira que merece castigo. Entonces, apenas depuestas las armas, vuelves a tomarlas."
   ],
   "note": "El catálogo comparte varios nombres con VII.319–328: la inversión retórica convierte a antiguos enemigos en servidores de Roma. No debe interpretarse como lista étnica fiable de unidades militares. Dominis carere puede aludir a la pérdida de jefes tras la disolución de la hegemonía huna; el poeta no identifica expresamente a este pueblo en el pasaje. La continuación, V.490 ss., se reserva para la próxima tanda. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-v-aetius-clemency",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "Aecio rechaza la muerte de Mayoriano",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina V, vv. 274–312 (desde Commotus in iras)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Wikisource · edición de W. B. Anderson (1936), texto latino",
+  "latin": [
+    "Commotus in iras\nAetius sic pauca refert: compesce furentis\nimpia vota animi, mortem mandare valebo\ninsontis, taceam nostri? quisquamne precatur\nut sine criminibus crimen fiat bene nasci?\nad poenam quis fata vocet?",
+    "tua viscera ferro,\nMaioriane, petam, Phoebus si nocte refulget,\nLuna die, duplex ponto si plaustra novatur\nParrhasis, Atlantem Tanais, si Bagrada cernit\nCaucason, Hercynii nemoris si stipite lintris\ntexta Nabataeum pro Rheno sulcat Hydaspen,\nsi bibit Hispanus Gangen tepidisque ab Erythris\nad Tartesiacum venit Indus aquator Hiberum,\nsi se Pollucis perfundit sanguine Castor,\nThesea Pirithoi, Pyladen si stravit Orestae\nvel furibunda manus, raperet cum Taurica sacra\nmatricida pius.",
+    "sed ne sprevisse dolorem\nforte tuum videar, vivat careatque parumper\nmilitia, heu! potuit nobis, nisi triste putasses,\nfortunam debere suam.",
+    "Sic fatur et illum\nrure iubet patrio suetos mutare labores,\nfatorum currente rota, quo disceret, agri\nquid possessorem maneat, quos denique mores\nius civile paret, ne solam militis artem\nferret ad imperium, suspenderat ilicet arma\nemeritus iuvenis, sterilis ieiunia terrae\nvomere fecundans. sic quondam consule curvo\nvertebas campos, paulum si pace sequestra\nclassica laxasses, fortis cui laeva regebat\nstivam post aquilas, humili dum iuncta camino\nvictoris fumum biberet palmata bubulci.",
+    "Principis interea gladio lacrimabile fatum\nclauserat Aetius; cuius quo tutius ille\nmagna Palatinis coniungeret agmina turmis,\nevocat hunc precibus, sed non se poena moratur\nsanguinis effusi (numerum collegerat ergo,\nnon animum populi): ferri mala crimina ferro\nsolvit et in vestram plus concidit ille ruinam,\niam tunc imperium praesentis principis aurea"
+  ],
+  "spanish": [
+    "Movido por la ira, Aecio responde brevemente: «Refrena los deseos impíos de tu ánimo enloquecido. ¿Podré ordenar la muerte de un inocente, por no decir de uno de los nuestros? ¿Acaso alguien pide que, sin delito alguno, el haber nacido bien se convierta en delito? ¿Quién llamaría al destino a juicio para castigarlo?",
+    "Heriré con el hierro tus entrañas, Mayoriano, si Febo brilla de noche y la Luna de día; si la doble Osa parrasia renueva sus carros en el mar; si el Don contempla el Atlas y el Bagradas el Cáucaso; si una barca hecha con madera del bosque Hercinio surca el Hidaspes nabateo en lugar del Rin; si el hispano bebe del Ganges y el indio viene desde el tibio mar Eritreo a buscar agua en el Íbero tartesio; si Cástor se baña en la sangre de Pólux, si la mano de Pirítoo derriba a Teseo o la de Orestes, aun en su delirio, a Pílades, cuando el piadoso matricida arrebataba los objetos sagrados de Táuride.",
+    "Pero para que no parezca que desprecio tu dolor, que viva y permanezca por un tiempo apartado de la milicia. ¡Ay! De no habértelo tomado tan a mal, habría podido debernos su fortuna».",
+    "Así habla y le ordena cambiar sus labores habituales por las del campo natal, mientras gira la rueda del destino, para que aprendiera qué espera al propietario de tierras y qué costumbres dispone el derecho civil, y no llevara al gobierno únicamente el arte del soldado. El joven, licenciado, colgó en seguida sus armas y fecundó con el arado la esterilidad de la tierra. Así también, en otro tiempo, tú, cónsul encorvado, volteabas los campos cuando una tregua de paz silenciaba un poco las trompetas: tu fuerte izquierda, después de las águilas, guiaba la esteva, mientras la toga triunfal del boyero vencedor, colgada junto al humilde hogar, absorbía el humo.",
+    "Entretanto Aecio había terminado su lamentable destino por la espada del príncipe. Para unir con mayor seguridad los grandes contingentes de Aecio a las tropas palatinas, aquel llamó a Mayoriano mediante ruegos. Pero no tardó el castigo por la sangre derramada —había reunido el número, no el ánimo del pueblo—: pagó con el hierro los crímenes del hierro y su caída acrecentó vuestra ruina. Ya entonces los áureos [destinos del príncipe presente...]"
+  ],
+  "note": "El último verso (312) inicia la frase que prosigue en 313: el corte se declara con puntos suspensivos y no se presenta como oración completa. Los adýn ata (imposibilidades cósmicas y mitológicas) dramatizan una negativa categórica. El panegirista atribuye a Aecio una voz moral que protege a Mayoriano aun cuando lo aparta de la milicia. La comparación agraria remite al ideal republicano del gobernante que conoce la vida civil. No son palabras documentadas de Aecio. Se omite un carácter adventicio de la transcripción antes de compesce. Traducción propia en prosa por unidades sintácticas, primera versión revisable. Se eliminan únicamente números de verso y marcas de paginación; cotejo crítico secundario pendiente."
+},
+{
+  "id": "sidonius-vii-after-aetius",
+  "reference": "r033",
+  "period": "456 · Memoria de 454–455",
+  "title": "La caída de Aecio y el vacío político de Occidente",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 357–387",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Wikisource · edición de W. B. Anderson (1936), texto latino",
+  "latin": [
+    "Iam prope fata tui bis senas vulturis alas\ncomplebant (scis namque tuos, scis, Roma, labores):\nAetium Placidus mactavit semivir amens;\nvixque tuo impositum capiti diadema, Petroni:\nilico barbaries, nec non sibi capta videri\nRoma Getis tellusque suo cessura furori;",
+    "raptores ceu forte lupi, quis nare sagaci\nmonstrat odor pinguem clausis ab ovilibus auram,\nirritant acuuntque famem portantque rapinae\nin vultu speciem, patulo ieiunia rictu\nfallentes; iam iamque tener spe frangitur agnus\natque absens avido crepitat iam praeda palato,",
+    "quin et Aremoricus piratam Saxona tractus\nsperabat, cui pelle salum sulcare Britannum\nludus et assuto glaucum mare findere lembo.\nFrancus Germanum primum Belgamque secundum\nsternebat, Rhenumque, ferox Alamanne, bibebas\nRomani ripis et utroque superbus in agro\nvel civis vel victor eras.",
+    "sed perdita cernens\nterrarum spatia princeps iam Maximus, unum\nquod fuit in rebus, peditumque equitumque magistrum\nte sibi, Avite, legit, collati rumor honoris\ninvenit agricolam, flexi dum forte ligonis\nexercet dentes vel pando pronus aratro\nvertit inexcoctam per pinguia iugera glaebam,\nsic quondam ad patriae res fractas pauper arator,\nCincinnate, venis veterem cum te induit uxor\nante boves trabeam dictatoremque salignae\nexcepere fores atque ad sua tecta ferentem\nquod non persevit, turpique e fasce gravata\nvile triumphalis portavit purpura semen."
+  ],
+  "spanish": [
+    "Ya los destinos casi habían cumplido las doce alas de tu buitre —bien conoces, Roma, tus sufrimientos—. El Plácido, enloquecido, hombre a medias, mató a Aecio; apenas te habían puesto la diadema en la cabeza, Petronio, cuando irrumpió la barbarie, y a los godos les parecía que Roma ya estaba cautiva y que la tierra cedería a su furor.",
+    "Como lobos rapaces a los que el olfato agudo descubre, desde los apriscos cerrados, un aire cargado de grasa, excitan y aguzan su hambre, y en el rostro llevan la apariencia de la rapiña, engañando su ayuno con las fauces abiertas: ya en su esperanza despedazan al tierno cordero y la presa, aún ausente, cruje en su paladar ávido.",
+    "También la región armoricana esperaba al pirata sajón, para quien era juego surcar el mar británico en una embarcación de piel y hendir las aguas verdosas en una barca cosida. El franco devastaba la Germania primera y la Bélgica segunda; tú, feroz alamán, bebías el Rin desde la ribera romana y en ambos territorios, orgulloso, eras ciudadano o vencedor.",
+    "Pero el príncipe Máximo, viendo perdidos tantos territorios, te eligió a ti, Avito, como única solución que quedaba, maestre de infantería y caballería. La noticia de la dignidad conferida lo encontró agricultor, manejando los dientes de la azada curva o, inclinado sobre el arado, volviendo el terrón todavía crudo de los campos fértiles. Así antaño acudiste tú, Cincinato, pobre labrador, a remediar la ruina de la patria: tu esposa te vistió ante los bueyes con la antigua trábea, las puertas de sauce recibieron al dictador y la púrpura triunfal, cargada con el humilde haz, llevó a su casa la semilla barata que él no había acabado de sembrar."
+  ],
+  "note": "Las doce alas evocan el augurio de los buitres de Rómulo y una cronología simbólica de Roma. Placidus es una designación poética de Valentiniano III; semivir constituye un insulto del panegirista, no una descripción objetiva. Germania prima y Belgica secunda son provincias. El paralelismo Cincinato–Avito legitima el retorno al poder mediante el ideal del servidor público llamado desde el campo. Traducción propia en prosa por unidades sintácticas, primera versión revisable. Se eliminan únicamente números de verso y marcas de paginación; cotejo crítico secundario pendiente."
+},
+{
+  "id": "sidonius-vii-avitus-embassy",
+  "reference": "r033",
+  "period": "456 · Memoria de 455",
+  "title": "Avito llega como embajador ante los godos",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 398–436",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Wikisource · edición de W. B. Anderson (1936), texto latino",
+  "latin": [
+    "hic iam disposito laxantes frena duello\nVesorum proceres raptim suspendit ab ira\nrumor, succinctum referens diplomate Avitum\n iam Geticas intrare domos positaque parumper\nmole magisterii legati iura subisse.",
+    "Obstupuere duces pariter Scythicusque senatus\net timuere, suam pacem ne forte negaret,\nsic rutilus Phaetonta levem cum carperet axis\n iam pallente die flagrantique excita mundo\npax elementorum fureret vel sicca propinquus\nsaeviret per stagna vapor limusque sitiret\npulvereo ponti fundo, tunc unica Phoebi\ninsuetum clemens exstinxit flamma calorem.",
+    "Hic aliquis tum forte Getes, dum falce recocta\nictibus informat saxoque cacuminat ensem,\n iam promptus caluisse tubis, iam iamque frequenti\ncaede sepulturus terram non hoste sepulto,\nclaruit ut primum nomen venientis Aviti,\nexclamat: periit bellum, date rursus aratra.",
+    "otia si replico priscae bene nota quietis,\nnon semel iste mihi ferrum tulit, o pudor! o di!\ntantum posse fidem! quid foedera lenta minaris,\nin damnum mihi fide meum? compendia pacis\net praestare iubes nos et debere, quis umquam\ncrederet? en Getici reges, parere volentes,\ninferius regnasse putant! nec dicere saltim\ndesidiae obtentu possum te proelia nolle:\npacem fortis amas. iam partes sternit Avitus;\ninsuper et Geticas praemissus continet iras\nMessianus; adhuc mandasti, et ponimus arma.\nquid restat quod posse velis? quod non sumus hostes\nparva reor; prisco tu si mihi notus in actu es,\nauxiliaris ero: vel sic pugnare licebit.",
+    "Haec secum rigido Vesus dum corde volutat,\nventum in conspectum fuerat, rex atque magister\npropter constiterant; hic vultu erectus, at ille\nlaetitia erubuit veniamque rubore poposcit,\npost hinc germano regis, hinc rege retento\nPalladiam implicitis manibus subiere Tolosam."
+  ],
+  "spanish": [
+    "Una noticia apartó de pronto de su ira a los principales visigodos, que soltaban las riendas para una guerra ya dispuesta: decía que Avito, provisto de un diploma oficial, entraba ya en las moradas godas y, dejando por un tiempo el peso de su mando, había asumido las facultades de un embajador.",
+    "Quedaron atónitos tanto los jefes como el senado escita, y temieron que acaso él les negara la paz. Así, cuando el carro ardiente llevaba al ligero Faetón, el día palidecía y, encendido el mundo, la armonía de los elementos se enfurecía; el vapor cercano abrasaba los estanques secos y el limo tenía sed en el fondo polvoriento del mar: entonces la única llama benigna de Febo apagó aquel calor desacostumbrado.",
+    "Entonces cierto godo, mientras daba forma a su espada recalentada y la afilaba en una piedra, dispuesto ya a enardecerse con las trompetas y a cubrir la tierra de muertos sin sepultar al enemigo, apenas se difundió el nombre de Avito que llegaba, exclamó: «¡Se acabó la guerra, devolvednos los arados!",
+    "Si recuerdo el reposo bien conocido de la antigua tranquilidad, más de una vez este hombre me quitó el hierro. ¡Qué vergüenza! ¡Dioses, cuánto puede la confianza! ¿Por qué me amenazas con tratados que me inmovilizan, confianza, para mi propio perjuicio? Nos ordenas a la vez proporcionar y deber los beneficios de la paz: ¿quién lo creería? ¡Los reyes godos, queriendo obedecer, creen haber reinado menos antes! Ni siquiera puedo decir que rehúyes los combates por indolencia: siendo valiente, amas la paz. Avito ya aplaca a los bandos; además, Mesiano, enviado por delante, contiene la ira goda. Hasta ahora solo has dado la orden y deponemos las armas. ¿Qué queda que quieras poder hacer? Que no seamos enemigos me parece poco; si te conozco por tu conducta de antaño, seré tu auxiliar: al menos así se me permitirá combatir».",
+    "Mientras el visigodo daba vueltas a estas palabras en su duro corazón, habían llegado a verse el rey y el maestre. Se habían detenido uno junto al otro: este con el rostro erguido, aquel enrojecido de alegría, y con ese rubor solicitó indulgencia. Después, cogiendo de un lado al hermano del rey y del otro al rey mismo, entraron con las manos entrelazadas en Tolosa, ciudad de Palas."
+  ],
+  "note": "Diploma designa la credencial oficial; legati iura diferencia su función de embajador de su mando militar. Scythicus senatus es una metáfora romana para la élite goda, no prueba de una institución idéntica al Senado romano. La traducción de los difíciles vv. 419–421 y de partes sternit es provisional. El contraste entre fides y coerción es el núcleo del discurso; el gesto de las manos entrelazadas pertenece a la representación poética del encuentro de Avito y el rey godo, no al de León y Atila. Traducción propia en prosa por unidades sintácticas, primera versión revisable. Se eliminan únicamente números de verso y marcas de paginación; cotejo crítico secundario pendiente."
+},
+{
+  "id": "sidonius-vii-gothic-council",
+  "reference": "r033",
+  "period": "456 · Memoria de 455",
+  "title": "El consejo godo: la memoria personal como garantía de paz",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 450–486 (hasta i durus pacemque nega)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Wikisource · edición de W. B. Anderson (1936), texto latino",
+  "latin": [
+    "exsilium patrum, plebis mala, principe caeso\ncaptivum imperium ad Geticas rumor tulit aures,\nluce nova veterum coetus de more Getarum\ncontrahitur; stat prisca annis viridisque senectus\nconsulis; squalent vestes ac sordida macro\nlintea pinguescunt tergo, nec tangere possunt\naltatae suram pelles, ac poplite nudo\nperonem pauper nodus suspendit equinum.",
+    "Postquam in consilium seniorum venit honora\npauperies pacisque simul rex verba poposcit,\ndux ait: optassem patriis securus in arvis\nemeritam, fateor, semper fovisse quietem,\nex quo militiae post munia trina superbum\npraefecturae apicem quarto iam culmine rexi.",
+    "sed dum me nostri princeps modo Maximus orbis\nignarum, absentem procerum per mille repulsas\nad lituos post iura vocat voluitque sonoris\npraeconem mutare tubis, promptissimus istud\narripui officium, vos quo legatus adirem.",
+    "foedera prisca precor, quae nunc meus ille teneret,\niussissem si forte, senex cui semper Avitum\nsectari crevisse fuit. tractare solebam\nres Geticas olim; scis te nescisse frequenter\nquae suasi nisi facta, tamen fortuna priorem\nabripuit genium; periit quodcumque merebar\ncum genitore tuo.",
+    "Narbonem tabe solutum\nambierat (tu parvus eras); trepidantia cingens\nmilia in infames iam iamque coegerat escas;\niam tristis propriae credebat defore praedae,\nsi clausus fortasse perit, cum nostra probavit\nconsilia et refugo laxavit moenia bello.",
+    "teque ipsum (sunt ecce senes) hoc pectore fultum\nhae flentem tenuere manus, si forsitan altrix\nte mihi, cum nolles, lactandum tolleret, ecce\nadvenio et prisci repeto modo pignus amoris.\nsi tibi nulla fides, nulla est reverentia patris,\ni durus pacemque nega."
+  ],
+  "spanish": [
+    "El rumor llevó a oídos de los godos el destierro de los senadores, las desgracias de la plebe y el Imperio cautivo tras la muerte del príncipe. Al amanecer se convoca una reunión de ancianos según la costumbre goda; comparece una vejez venerable por sus años y aún vigorosa para aconsejar. Las ropas están sucias, las telas mugrientas se engrasan contra las espaldas enjutas; las pieles, levantadas, no alcanzan la pantorrilla, y un humilde nudo sostiene, con la corva desnuda, el calzado de cuero de caballo.",
+    "Cuando aquella pobreza honorable acudió al consejo de los ancianos y el rey solicitó las palabras de paz, dijo el general: «Habría deseado, lo confieso, cultivar para siempre en los campos patrios el reposo bien ganado, desde que, después de tres cargos militares, alcancé la elevada dignidad de prefecto como cuarto grado.",
+    "Pero cuando Máximo, príncipe de nuestro mundo, me llamó sin yo saberlo, estando ausente, después de mil negativas de los principales, desde la administración del derecho a las trompetas de guerra, y quiso cambiar el pregonero por las trompetas sonoras, acepté con toda presteza este cargo para acudir ante vosotros como embajador.",
+    "Pido los antiguos tratados, que aún mantendría, si yo se lo hubiera ordenado, aquel viejo amigo mío para quien crecer siempre significó seguir a Avito. Solía tratar antes los asuntos godos; sabes que muchas veces no conociste mis consejos hasta verlos realizados. Sin embargo, la fortuna se llevó al protector anterior: con tu padre pereció todo cuanto había merecido.",
+    "Había cercado Narbona, consumida por la penuria —tú eras pequeño—; rodeando a miles de personas aterrorizadas, casi las había obligado a alimentarse de cosas infames. Ya temía, afligido, perder su propia presa si los sitiados morían, cuando aprobó nuestros consejos y, al retirar la guerra, liberó las murallas.",
+    "Y a ti mismo —aquí están los ancianos— te sostuvieron contra este pecho estas manos cuando llorabas, si acaso tu nodriza quería apartarte de mí para darte el pecho contra tu voluntad. Aquí me presento y reclamo ahora la garantía de aquel antiguo afecto. Si no tienes confianza alguna, si no sientes respeto alguno por tu padre, sé duro y niega la paz»."
+  ],
+  "note": "El poeta construye un discurso diplomático en el que la memoria del trato personal y el recuerdo del padre sustituyen al poder coercitivo. Honora pauperies dignifica la austeridad del consejo; el retrato de la ropa es literario, no descripción etnográfica universal. Genium en v. 473 y el referente de senex admiten interpretación; se propone una versión contextual y se marca para revisión. El v. 486 se divide con el comienzo de la reacción del consejo; se termina aquí el discurso de Avito. Traducción propia en prosa por unidades sintácticas, primera versión revisable. Se eliminan únicamente números de verso y marcas de paginación; cotejo crítico secundario pendiente."
+},
+{
+  "id": "sidonius-v-tuldila-discipline",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "Clemencia, obediencia y disciplina militar",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina V, vv. 499–510; 527–538; 549–552 (selección)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Wikisource · edición de W. B. Anderson (1936), texto latino",
+  "latin": [
+    "tu tamen hanc differs poenam, sed sanguinis auctor\nmaioris, dum parcis, eras. non pertulit ultra\nhoc pro te plus cauta manus vestrumque pudorem\nsprevit pro vobis; primi cadit hostia belli\nquisque rebellis erat. praedam quoque dividis illis,\nmens devota quibus fuerat: quae territa servit\nexemplo, gaudet pretio.",
+    "Pharsalica Caesar\narva petens subitas ferro compescuit iras;\nsed sua membra secans, ut causae mole coactus,\nflevit quos perimit; vestris haec proficit armis\nseditio: quodcumque iubes, nisi barbarus audit,\nhic cadit, ut miles timeat.",
+    "quod iubet hic lex rebus erit; non flectitur umquam\na coeptis damnumque putat si temporis iras\nvel per damna timet, qua dicam gente creatum\nquem Scytha non patior? cuius lac tigridis infans\nHyrcana sub rupe bibit? quae sustulit istum\naxe meo gravior tellus? en vertice summo\nalgentes cogit turmas ac frigora ridet,\ndum solus plus mente calet, cum classica regis\nArctoi sequerer, Romani principis arma\nCaesareumque larem luxu torpere perenni\naudieram: dominos nil prodest isse priores\nsi rex hic quoque fortis erat.",
+    "aestatem sub Syrte dabo. sic agmina voce\nerigis exemploque levas primusque labores\naggrederis, quoscumque iubes; tum cetera paret\nturba libens, servit propriis cum legibus auctor."
+  ],
+  "spanish": [
+    "Sin embargo, tú aplazas este castigo, y al perdonar eras causa de un derramamiento de sangre mayor. No lo toleró por más tiempo una tropa más prudente en tu favor, que por ti despreció tu escrúpulo: todo rebelde cae como víctima de la primera guerra. Repartes también el botín entre aquellos cuyo ánimo había permanecido fiel: la multitud que sirve aterrada por el ejemplo se alegra de la recompensa.",
+    "César, cuando se dirigía a los campos de Farsalia, reprimió con el hierro las iras repentinas; pero, cortando sus propios miembros, obligado por el peso de la causa, lloró a aquellos a quienes dio muerte. A vuestras armas, en cambio, beneficia esta sedición: si el bárbaro no escucha cuanto ordenas, cae para que el soldado tema.",
+    "Lo que este manda será ley para las cosas; jamás desiste de sus empresas, y considera una pérdida temer, aun a costa de pérdidas, las iras del tiempo. ¿De qué pueblo diré que ha nacido aquel a quien yo, escita, no soporto? ¿De qué tigresa bebió leche de niño bajo una roca de Hircania? ¿Qué tierra más inclemente que mi norte lo crió? Mirad: en lo alto de la cumbre reúne las tropas ateridas y se ríe del frío, mientras él solo tiene más calor en su ánimo. Cuando seguía las trompetas del rey del norte, había oído que las armas del príncipe romano y el hogar cesáreo languidecían en un lujo perpetuo. De nada sirve que se hayan ido los anteriores señores, si también este rey es valeroso».",
+    "«Os daré verano bajo la Sirte». Así levantas las tropas con la voz, las alivias con el ejemplo y acometes primero todos los trabajos que ordenas. Entonces el resto de la multitud obedece de buen grado, cuando el autor de las leyes se somete a las suyas propias."
+  ],
+  "note": "Selección discontinua que continúa el episodio de Tuldila (V.485–489). Se omite el símil báquico de vv. 490–498, que contiene una laguna señalada por cruces en Anderson, y parte del marco alpino. El discurso del soldado escita es creación encomiástica: no sabemos si fue pronunciado, ni si su anterior rey del norte era Atila. El final formula una concepción del mando ejemplar en que el gobernante se somete a sus propias leyes. La Sirte anuncia el contraste con el calor africano. Traducción propia en prosa por unidades sintácticas, primera versión revisable. Se eliminan únicamente números de verso y marcas de paginación; cotejo crítico secundario pendiente."
 }
 ];
 
