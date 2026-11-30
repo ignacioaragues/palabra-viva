@@ -44,7 +44,8 @@ const DOSSIER_AREAS={
   'privilegio-actualidad':'pensamiento',
   'estados-con-aura':'historia',
   'garay':'literatura',
-  'el-carpintero':'literatura'
+  'el-carpintero':'literatura',
+  'volver-a-buscarte':'literatura'
 };
 const areaFor=item=>PROJECT_AREAS.some(([id])=>id===item.area)?item.area:(DOSSIER_AREAS[item.slug]||'otros');
 function fillAreaOptions(select,value='otros'){
@@ -190,7 +191,7 @@ function shiftProject(id,delta){
 function linkFor(item){
   // Nunca abrir rutas creadas por usuarios: solo slugs permitidos por la app.
   if(!dossierRows.some(d=>d.slug===item.slug))return '';
-  const allowed=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero'];
+  const allowed=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte'];
   return allowed.includes(item.slug)?'./'+item.slug+'/':'';
 }
 function renderIndex(){
@@ -476,6 +477,8 @@ function showProjects(rows){
       ? 'Ocho lecciones y una biblioteca de fuentes para estudiar la alquimia histórica.'
       : item.slug==='el-carpintero'
       ? 'Georg Elser, conciencia individual y dramaturgia del interrogatorio.'
+      : item.slug==='volver-a-buscarte'
+      ? 'Teatro y ficción especulativa · biblioteca y cuaderno de escritura.'
       : 'Cuaderno de investigación privado.';
     info.append(count,title,caption);
     let preview=null;
@@ -486,6 +489,7 @@ function showProjects(rows){
       'estados-con-aura':['estados-con-aura-grabado.webp','Grabado de una ciudad amurallada de inspiración histórica'],
       'alquimia':['alquimia-portada.svg','Horno alquímico, crisol y recipientes de vidrio'],
       'el-carpintero':['el-carpintero.svg','Grabado de una mesa y dos sillas'],
+      'volver-a-buscarte':['volver-a-buscarte.webp','Grabado de un reencuentro a través de un telón'],
       'garay':['garay-portada.svg','Retrato del protagonista de Garay en un paisaje nevado']
     };
     if (artwork[item.slug]) {
@@ -501,7 +505,7 @@ function showProjects(rows){
     }
     const action=document.createElement('a');action.className='primary';
     // No cargar rutas arbitrarias desde la base de datos.
-    action.href=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero'].includes(item.slug)?'./'+item.slug+'/':'./';
+    action.href=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte'].includes(item.slug)?'./'+item.slug+'/':'./';
     action.append('Abrir proyecto ');
     const icon=document.createElement('span');icon.textContent='→';action.append(icon);
     if(preview)card.append(info,preview,action);
