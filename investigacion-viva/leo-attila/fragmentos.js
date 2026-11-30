@@ -1795,6 +1795,138 @@ export const passages = [
     "Pero ¿por qué soltamos las riendas a un dolor excesivo? Antes bien, perdonad a los afligidos y no imputéis culpa a quienes sufren. Pues otra región entregada espera la servidumbre; la arverna, el suplicio. Si no podéis remediar nuestros últimos males, lograd al menos con ruegos diligentes que siga viva la sangre de aquellos cuya libertad va a morir: preparad tierra para los desterrados, rescate para quienes serán cautivos, provisiones para los que partirán. Si nuestra muralla se abre a los enemigos, que la vuestra no esté cerrada a los huéspedes. Dígnate acordarte de nosotros, señor obispo."
   ],
   "note": "Greco es obispo de Marsella. Sidonio denuncia la entrega de Auvernia en el acuerdo entre el Imperio y Eurico. Su voz constituye un contrapunto a las narraciones triunfales de la diplomacia: una paz puede ser experimentada como abandono por quienes soportan su coste. La carta no es sobre León ni sobre el Mincio. El suplemento editorial <tristis> se mantiene visible en el original. Se omite el comienzo de §1 y §5. Traducción propia, primera versión revisable; cotejo del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-letters-anianus",
+  "reference": "r034",
+  "period": "c. 478–479 · Memoria de 451",
+  "title": "Aniano de Orleans y la historia de Atila que Sidonio abandonó",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VIII.15.1–2 (carta completa)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "Dum laudibus summis sanctum Annianum, maximum consummatissimumque pontificem, Lupo parem Germanoque non imparem, vis celebrari fideliumque desideras pectoribus infigi viri talis ac tanti mores merita virtutes, cui etiam illud non absque iustitia gloriae datur, quod te successore decessit, exegeras mihi, ut promitterem tibi Attilae bellum stilo me posteris intimaturum, quo videlicet Aurelianensis urbis obsidio oppugnatio, inruptio nec direptio et illa vulgata exauditi caelitus sacerdotis vaticinatio continebatur.",
+    "coeperam scribere; sed operis arrepti fasce perspecto taeduit inchoasse; propter hoc nullis auribus credidi quod primum me censore damnaveram. dabitur, ut spero, precatui tuo et meritis antistitis summi, quatenus praeconio suo sub quacumque et quidem celeri occasione famulemur. ceterum tu creditor iustus laudabiliter hoc imprudentiae temerarii debitoris indulseris, ut quod mihi insolubile videtur tibi quoque videatur inreposcibile. memor nostri esse dignare, domine papa."
+  ],
+  "spanish": [
+    "Como quieres que se celebre con las mayores alabanzas a san Aniano, pontífice excelso y consumadísimo, igual a Lupo y en nada inferior a Germán, y deseas que se graben en los corazones de los fieles las costumbres, méritos y virtudes de un varón tan insigne —a quien, además, no sin justicia se atribuye la gloria de haber muerto dejándote por sucesor—, me habías exigido que te prometiera dar a conocer por escrito a la posteridad la guerra de Atila. En ella se comprendían, desde luego, el sitio y asalto de la ciudad de Orleans, la entrada en ella sin saqueo y aquella célebre profecía del sacerdote escuchado por el cielo.",
+    "Había comenzado a escribir; pero, al comprender el peso de la empresa acometida, lamenté haberla iniciado. Por eso no confié a oído alguno lo que yo mismo había condenado como primer censor. Espero que se conceda a tu ruego y a los méritos del insigne obispo que podamos servir a su elogio en alguna ocasión, y pronto. Por lo demás, tú, acreedor justo, perdonarás loablemente a la imprudencia de este deudor temerario, de modo que lo que a mí me parece imposible pagar también a ti te parezca imposible reclamar. Dígnate acordarte de nosotros, señor obispo."
+  ],
+  "note": "Próspero, destinatario y sucesor de Aniano en Orleans, no es necesariamente el cronista Próspero de Aquitania; no deben confundirse. La carta atestigua un proyecto historiográfico abandonado y la circulación de una tradición sobre Aniano. Inruptio nec direptio distingue entrada y saqueo. No demuestra la historicidad del elemento milagroso ni describe la embajada de León. Texto contrastable en https://scholarly.romanletters.org/letters/sidonius_apollinaris/8015/?view=original. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
+},
+{
+  "id": "sidonius-letters-lupus-episcopal-authority",
+  "reference": "r034",
+  "period": "Década de 470 · Episcopado galo",
+  "title": "Lupo de Troyes: el obispo como veterano espiritual",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VI.1.1, 3–5 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "Benedictus spiritus sanctus et pater dei omnipotentis, quod tu, pater patrum, et episcopus episcoporum et alter saeculi tui Iacobus, de quadam specula caritatis nec de inferiore Hierusalem tota ecclesiae dei nostri membra superinspicis, dignus qui omnes consoleris infirmos quique merito ab omnibus consularis.",
+    "ergone cum sis procul ambiguo primus omnium toto, qua patet, orbe pontificum, cum praerogativae subiciatur, cum censurae tuae adtremat etiam turba collegii, cum in gravitatis vestrae comparationem ipsa etiam grandaevorum corda puerascant, cum post desudatas militiae Lirinensis excubias et in apostolica sede novem iam decursa quinquennia utriusque sanctorum ordinis quendam te conclamatissimum primipilarem spiritalia castra venerentur, tu nihilominus hastatorum antesignatorumque paulisper contubernio sequestratus ultimos calones tuos lixasque non despicis et ad extimos trahariorum, qui per insipientiam suam adhuc ad carnis sarcinas sedent, crucis diu portatae vexilla circumfers ac manum linguae porrigis in conscientia vulneratis?",
+    "nosti, ut apparet, ex adversa acie sauciatos, dux veterane, colligere et peritissimus tubicen ad Christum a peccatis receptui canere; et evangelici pastoris exemplo non amplius laetaris, si permaneant sani, quam si non remaneant desperati.",
+    "sed ora, ut quandoque resipiscam, quantum meas deprimat oneris impositi massa cervices. facinorum continuatione miser eo necessitatis accessi, ut is pro peccato populi nunc orare compellar, pro quo populus innocentum vix debet impetrare si supplicet."
+  ],
+  "spanish": [
+    "Bendito sea el Espíritu Santo y el Padre de Dios omnipotente, porque tú, padre de padres, obispo de obispos y otro Santiago de tu siglo, desde cierta atalaya de la caridad y no desde la Jerusalén inferior, supervisas todos los miembros de la Iglesia de nuestro Dios, digno de consolar a todos los débiles y de que todos recurran con razón a tu consejo.",
+    "¿Acaso, siendo sin duda el primero de todos los pontífices en todo cuanto abarca el mundo, sometiéndose a tu preeminencia y temblando ante tu censura incluso la multitud de tus colegas, volviéndose infantiles hasta los corazones de los ancianos en comparación con vuestra gravedad, y venerándote los campamentos espirituales, tras las esforzadas vigilias de la milicia de Lérins y nueve quinquenios ya transcurridos en la sede apostólica, como una especie de celebérrimo centurión primipilo de ambos órdenes de santos, tú, sin embargo, apartándote por un momento de la compañía de lanceros y abanderados, no desprecias a los últimos mozos de campamento y vivanderos, llevas los estandartes de la cruz que desde hace tanto tiempo cargas hasta los más apartados rezagados, que por su insensatez siguen sentados junto al equipaje de la carne, y tiendes la mano de tu palabra a los heridos en la conciencia?",
+    "Sabes, según parece, general veterano, recoger a los heridos de las filas contrarias y, trompetero expertísimo, tocar a retirada de los pecados hacia Cristo. A ejemplo del pastor evangélico, no te alegras más de que permanezcan sanos que de que no permanezcan desesperados.",
+    "Pero ruega para que alguna vez cobre conciencia de cuánto oprime mi cuello la masa de la carga impuesta. Desdichado, por la continuación de mis faltas he llegado a tal necesidad que ahora me veo obligado a orar por el pecado del pueblo, siendo yo aquel por quien apenas debería obtener perdón un pueblo de inocentes si suplicara."
+  ],
+  "note": "Primus omnium y episcopus episcoporum son hipérboles dirigidas a Lupo, obispo de Troyes, no afirmaciones de una jurisdicción universal efectiva. La metáfora militar transfiere al episcopado el vocabulario de la disciplina romana. La sede apostólica mencionada es la de Lupo; no equivale aquí a la sede romana. La carta es posterior al encuentro de 452. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
+},
+{
+  "id": "sidonius-letters-lupus-captives",
+  "reference": "r034",
+  "period": "Década de 470 · Auvernia y Troyes",
+  "title": "La intervención episcopal ante el tráfico de cautivos",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VI.4.1–3 (carta completa)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "Praeter officium, quod incomparabiliter eminenti apostolatui tuo sine fine debetur, etsi absque intermissione solvatur, commendo supplicum baiulorum pro nova necessitudine vetustam necessitatem, qui in Arvernam regionem longum iter, his quippe temporibus, emensi casso labore venerunt. namque unam feminam de affectibus suis, quam forte Vargorum (hoc enim nomine indigenas latrunculos nuncupant) superventus abstraxerat, isto deductam ante aliquot annos isticque distractam cum non falso indicio comperissent, certis quidem signis sed non recentibus inquisivere vestigiis.",
+    "atque obiter haec eadem laboriosa, priusquam hi adessent, in negotiatoris nostri domo dominioque palam sane venumdata defungitur, quodam Prudente (hoc viro nomen), quem nunc Tricassibus degere fama divulgat, ignotorum nobis hominum collaudante contractum; cuius subscriptio intra formulam nundinarum tamquam idonei adstipulatoris ostenditur. auctoritas personae, opportunitas praesentiae tuae inter coram positos facile valebit, si dignabitur, seriem totius indagare violentiae, quae, quod gravius est, eo facinoris accessit, quantum portitorum datur nosse memoratu, ut etiam in illo latrocinio quendam de numero viantum constet extinctum.",
+    "sed quia iudicii vestri medicinam expetunt civilitatemque, qui negotium criminale parturiunt, vestrarum, si bene metior, partium pariter et morum est, aliqua indemni compositione istorum dolori, illorum periculo subvenire et quodam salubris sententiae temperamento hanc partem minus afflictam, illam minus ream et utramque plus facere securam; ne iurgii status, ut sese fert temporis locique civilitas, talem descendat ad terminum, quale coepit habere principium. memor nostri esse dignare, domine papa."
+  ],
+  "spanish": [
+    "Además del deber que se debe sin término a tu apostolado incomparablemente eminente, aunque se cumpla sin interrupción, te encomiendo, en virtud de un vínculo reciente, una antigua necesidad de los portadores suplicantes, que han recorrido un largo camino hasta la región arverna —y en estos tiempos— con trabajo infructuoso. Habían sabido por información fidedigna que una mujer de entre sus seres queridos, arrebatada por una incursión de los vargos (así llaman a los ladrones indígenas), había sido conducida allí hacía algunos años y vendida en el lugar. La buscaron siguiendo indicios ciertos, aunque huellas ya antiguas.",
+    "Entretanto, antes de que llegaran, aquella desdichada, vendida públicamente, muere en la casa y bajo el dominio de nuestro comerciante. Un tal Prudente —así se llama este hombre—, que según la fama vive ahora en Troyes, había avalado el contrato de personas desconocidas para nosotros; su firma aparece en el documento de compraventa como garante idóneo. La autoridad de tu persona y la oportunidad de tu presencia entre las partes podrán fácilmente, si te dignas hacerlo, investigar toda la sucesión de aquella violencia, que, lo que es más grave, alcanzó tal extremo criminal, según permite saber el relato de los portadores, que consta que en aquel latrocinio murió también uno de los viajeros.",
+    "Pero puesto que quienes plantean una causa criminal buscan el remedio y la moderación de vuestro juicio, corresponde, si no me equivoco, a vuestro oficio y a vuestro carácter socorrer, mediante algún acuerdo que evite nuevos daños, al dolor de unos y al peligro de otros; y, por la moderación de una sentencia saludable, hacer a esta parte menos afligida, a aquella menos culpable y a ambas más seguras, para que el litigio, según lo permitan las circunstancias del tiempo y lugar, no llegue a un final semejante a su principio. Dígnate acordarte de nosotros, señor obispo."
+  ],
+  "note": "La cautiva había muerto antes de que sus allegados la encontraran. Sidonio pide intervención de Lupo como mediador en una causa criminal y patrimonial: no describe una liberación de cautivos por Atila. La fórmula de composición muestra una función judicial y pacificadora del episcopado. Los vargi son aquí bandidos locales. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
+},
+{
+  "id": "sidonius-letters-syagrius-burgundian",
+  "reference": "r034",
+  "period": "Siglo V · Entorno burgundio",
+  "title": "La lengua del bárbaro y el corazón romano",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae V.5.1–4 (carta completa)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "Cum sis consulis pronepos idque per virilem successionem (quamquam id ad causam subiciendam minus attinet), cum sis igitur e semine poetae, cui procul dubio statuas dederant litterae, si trabeae non dedissent (quod etiam nunc auctoris culta versibus verba testantur), a quo studia posterorum ne parum quidem, quippe in hac parte, degeneraverunt, immane narratu est, quantum stupeam sermonis te Germanici notitiam tanta facilitate rapuisse.",
+    "atqui pueritiam tuam competenter scholis liberalibus memini imbutam et saepenumero acriter eloquenterque declamasse coram oratore satis habeo compertum. atque haec cum ita sint, velim dicas, unde subito hauserunt pectora tua euphoniam gentis alienae, ut modo mihi post ferulas lectionis Maronianae postque desudatam varicosi Arpinatis opulentiam loquacitatemque quasi de + harilao vetere novus falco prorumpas?",
+    "aestimari minime potest, quanto mihi ceterisque sit risui, quotiens audio, quod te praesente formidet linguae suae facere barbarus barbarismum. adstupet tibi epistulas interpretanti curva Germanorum senectus et negotiis mutuis arbitrum te disceptatoremque desumit. novus Burgundionum Solon in legibus disserendis, novus Amphion in citharis, sed trichordibus, temperandis amaris frequentaris, expeteris oblectas, eligeris adhiberis, decernis audiris. et quamquam aeque corporibus ac sensu rigidi sint indolatilesque, amplectuntur in te pariter et discunt sermonem patrium, cor Latinum.",
+    "restat hoc unum, vir facetissime, ut nihilo segnius, vel cum vacabit, aliquid lectioni operae impendas custodiasque hoc, prout es elegantissimus, temperamentum, ut ista tibi lingua teneatur, ne ridearis, illa exerceatur, ut rideas. vale."
+  ],
+  "spanish": [
+    "Siendo bisnieto de un cónsul por línea masculina —aunque esto importa menos para el asunto que voy a plantear—, descendiente, pues, de un poeta a quien sin duda las letras habrían otorgado estatuas si no se las hubiera otorgado la toga consular, como todavía atestiguan las palabras elegantes de sus versos, y no habiendo degenerado en absoluto de él los estudios de sus descendientes, al menos en este aspecto, es extraordinario de contar cuánto me asombra que hayas adquirido con tanta facilidad el conocimiento de la lengua germánica.",
+    "Recuerdo que en tu infancia recibiste la debida educación liberal y sé bien que declamaste repetidamente con agudeza y elocuencia ante el maestro de retórica. Siendo así, quisiera que me dijeras de dónde bebió repentinamente tu corazón la eufonía de un pueblo extraño, de manera que ahora, después de las férulas de la lectura de Virgilio y de haber sudado con la riqueza y locuacidad del varicoso arpinate, irrumpas ante mí como un halcón nuevo salido de un viejo [pasaje corrupto].",
+    "No cabe estimar cuánto nos hace reír a mí y a los demás oír que, en tu presencia, un bárbaro teme cometer un barbarismo en su propia lengua. La encorvada vejez de los germanos te admira interpretando sus cartas y te escoge por árbitro y juez de sus asuntos mutuos. Nuevo Solón de los burgundios al discutir las leyes, nuevo Anfión al afinar sus cítaras —aunque de tres cuerdas—, eres amado y frecuentado, solicitado y deleitas, elegido y consultado, decides y te escuchan. Y aunque sean toscos y difíciles de pulir tanto en cuerpo como en entendimiento, en ti abrazan y aprenden a la vez su lengua patria y un corazón latino.",
+    "Solo queda una cosa, hombre ingeniosísimo: que, sin menor diligencia, cuando tengas tiempo, dediques algún esfuerzo a la lectura y conserves, como hombre tan refinado, este equilibrio: que mantengas esa lengua para no ser objeto de risa, y cultives aquella otra para poder reírte tú. Adiós."
+  ],
+  "note": "El signo + en harilao marca un pasaje problemático; no se impone una conjetura no verificada. La carta a Siagrio combina humor, prejuicios aristocráticos y reconocimiento del valor de la competencia lingüística. Germanicus designa aquí la lengua del entorno burgundio, no el alemán moderno. El mediador romano puede conservar su identidad cultural al dominar la lengua de otro pueblo. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
+},
+{
+  "id": "sidonius-letters-ecdicius",
+  "reference": "r034",
+  "period": "Década de 470 · Clermont",
+  "title": "Ecdicio y la defensa de la romanidad provincial",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae III.3.1–3 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "Si quando, nunc maxume Arvernis meis desideraris, quibus dilectio tui immane dominatur, et quidem multiplicibus ex causis: primum quod summas in affectu partes iure sibi usurpat terra quae genuit; dein quod saeculo tuo solus ferme mortalium es, qui patriae non minus desiderii nasciturus quam gaudii natus feceris; astipulantur assertis materni quondam puerperii tempora, quae proficiente conceptu concordantibus civium votis numerabantur.",
+    "omitto illa communia quidem sed quae non mediocria caritatis incitamenta sunt, istius tibi reptatas caespitis glaebas. praetereo quod haec primum gramina incessu, flumina natatu, venatu nemora fregisti. omitto quod hic primum tibi pila pyrgus, accipiter canis, equus arcus ludo fuere. mitto istic ob gratiam pueritiae tuae undique gentium confluxisse studia litterarum tuaeque personae quondam debitum, quod sermonis Celtici squamam depositura nobilitas nunc oratorio stilo, nunc etiam Camenalibus modis imbuebatur.",
+    "illud in te affectum principaliter universitatis accendit, quod quos olim Latinos fieri exegeras barbaros deinceps esse vetuisti."
+  ],
+  "spanish": [
+    "Si alguna vez te han echado de menos, ahora más que nunca lo hacen mis arvernos, entre quienes domina inmensamente el amor hacia ti, y por múltiples causas: primero, porque la tierra que te engendró reclama con derecho la parte principal de tu afecto; después, porque en tu siglo eres casi el único de los mortales que, antes de nacer, has suscitado en la patria tanto deseo como alegría después de nacido. Así lo atestiguan los tiempos de tu gestación, que, conforme esta avanzaba, se contaban con los deseos concordes de los ciudadanos.",
+    "Omito aquellos motivos comunes, aunque no pequeños, de cariño: los terrones de esta tierra sobre los que gateaste. Paso por alto que aquí por primera vez hollaste la hierba caminando, los ríos nadando y los bosques cazando. Omito que aquí fueron tus primeros juegos la pelota y la torre de dados, el azor y el perro, el caballo y el arco. Dejo de lado que, por la gracia de tu infancia, confluyeron aquí desde todas partes los estudios literarios, y que en otro tiempo se debió a tu persona que la nobleza, dispuesta a despojarse de la escama de la lengua céltica, se impregnase del estilo oratorio y también de los ritmos de las Musas.",
+    "Lo que principalmente encendió hacia ti el afecto de toda la comunidad fue que impediste después que se volvieran bárbaros aquellos a quienes antes habías obligado a hacerse latinos."
+  ],
+  "note": "Ecdicio, hijo de Avito, personifica la defensa de Clermont en la década de 470. La expresión Latinos fieri se refiere al ideal cultural y social de la aristocracia de Sidonio, no a una prueba de sustitución lingüística completa. El corte se sitúa tras la primera frase de §3: se reserva la narración encomiástica de su actuación militar. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
+},
+{
+  "id": "sidonius-letters-episcopal-election",
+  "reference": "r034",
+  "period": "Década de 470 · Elección episcopal de Bourges",
+  "title": "Elegir a un obispo: autoridad, competencia y contradicciones",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VII.9.3, 6–10 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino de Wikisource (edición no identificada)",
+  "latin": [
+    "neque [enim] valuissemus aliquid in commune consulere, nisi iudicii sui faciens plebs lenita iacturam sacerdotali se potius iudicio subdidisset, presbyterorum sane paucis angulatim fringultientibus, porro autem palam ne mussitantibus quidem, quia plerique non minus suum quam reliquos ordines pertimescebant.",
+    "at nunc mediocritatem meam manet longe diversa condicio, cui per suspiriosas voragines et flagitiorum volutabra gradienti professionis huiusce pondus impactum est; et prius quam ulli bonorum reddam discentis obsequium, cogor debere ceteris docentis officium.",
+    "sed quoniam vestro sic libitum errori, ut ipse prudentia carens prudentem vobis in cuiusque personam bona multa concurrant sub ope Christi episcopum exquiram, noveritis huiusmodi assensu multum me honoris, plus oneris excipere.",
+    "si quempiam nominavero monachorum, quamvis illum, Paulis Antoniis, Hilarionibus, Macariis conferendum, sectatae anachoreseos praerogativa comitetur, aures ilico meas incondito tumultu circumstrepitas ignobilium pumilionum murmur everberat conquerentum: 'hic qui nominatur', inquiunt, 'non episcopi, sed potius abbatis complet officium et intercedere magis pro animabus apud caelestem quam pro corporibus apud terrenum iudicem potest'. sed quis non exacerbescat, cum videat sordidari virtutum sinceritatem criminatione vitiorum?",
+    "si eligimus humilem, vocatur abiectus: si proferimus erectum, superbire censetur; si minus institutum, propter imperitiam creditur irridendus: si aliquatenus doctum, propter scientiam clamatur inflatus; si severum, tamquam crudelis horretur: si indulgentem, facilitate culpatur; si simplicem, despicitur ut brutus: si acrem, vitatur ut callidus; si diligentem, superstitiosus decernitur: si remissum, negligens iudicatur; si sollertem, cupidus: si quietum, pronuntiatur ignavus; si abstemium producimus, avarus accipitur: si eum qui prandendo pascat, edacitatis impetitur: si eum qui pascendo ieiunet, vanitatis arguitur."
+  ],
+  "spanish": [
+    "No habríamos podido deliberar nada en común si la plebe, apaciguada y renunciando a su propio juicio, no se hubiese sometido antes al juicio sacerdotal. Algunos presbíteros ciertamente gorjeaban en los rincones, pero en público ni siquiera murmuraban, porque la mayoría temía no menos a su propio orden que a los demás.",
+    "Ahora, en cambio, a mi mediocridad le espera una condición muy distinta: mientras transitaba por abismos de suspiros y lodazales de ignominias, se me impuso el peso de esta profesión. Y antes de haber rendido a ningún hombre bueno la obediencia del discípulo, me veo obligado a deber a los demás el oficio del maestro.",
+    "Pero ya que así ha placido a vuestro error que yo, falto de prudencia, os busque con la ayuda de Cristo un obispo prudente, en cuya persona concurran muchos bienes, sabed que con semejante consentimiento recibo mucho honor y más carga.",
+    "Si propongo a alguno de los monjes, aunque lo acompañe la preeminencia de una vida anacorética que permita compararlo con los Pablos, Antonios, Hilariones y Macarios, de inmediato azota mis oídos, rodeados de un tumulto desordenado, el murmullo de unos hombrecillos innobles que se quejan: «Este que se propone», dicen, «cumple el oficio de un abad más que el de un obispo y puede interceder mejor por las almas ante el juez celestial que por los cuerpos ante el juez terrenal». Pero ¿quién no se exaspera al ver mancillada la pureza de las virtudes por la acusación de vicios?",
+    "Si elegimos al humilde, lo llaman abyecto; si presentamos al erguido, se le juzga soberbio; si es poco instruido, creen que merece burla por su ignorancia; si es algo docto, gritan que está hinchado por su saber; si es severo, lo aborrecen como cruel; si indulgente, lo culpan por su condescendencia; si sencillo, lo desprecian como estúpido; si agudo, lo evitan como astuto; si diligente, lo declaran supersticioso; si relajado, lo juzgan negligente; si hábil, codicioso; si tranquilo, indolente; si presentamos al abstemio, lo toman por avaro; si a quien alimenta a otros comiendo con ellos, lo acusan de glotonería; si a quien ayuna mientras alimenta a otros, le reprochan vanidad."
+  ],
+  "note": "Fragmentos del relato y del discurso de elección episcopal. Sidonio reproduce objeciones a un candidato monástico: la comunidad esperaba del obispo intercesión ante poderes seculares, además de la espiritual. Las antítesis finales dramatizan lo difícil de conciliar exigencias contrapuestas. Se conservan los corchetes de la edición digital; se omiten varios desarrollos intermedios. Traducción propia del original latino, primera versión revisable; queda pendiente cotejo con una edición crítica identificada."
 }
 ];
 
