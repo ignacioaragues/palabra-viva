@@ -45,7 +45,6 @@ const DOSSIER_AREAS={
   'estados-con-aura':'historia',
   'garay':'literatura',
   'el-carpintero':'literatura',
-  'volver-a-buscarte':'literatura',
   'volver-a-buscarte':'literatura'
 };
 const areaFor=item=>PROJECT_AREAS.some(([id])=>id===item.area)?item.area:(DOSSIER_AREAS[item.slug]||'otros');
@@ -479,8 +478,6 @@ function showProjects(rows){
       : item.slug==='el-carpintero'
       ? 'Georg Elser, conciencia individual y dramaturgia del interrogatorio.'
       : item.slug==='volver-a-buscarte'
-      ? 'Teatro y ficción especulativa · biblioteca y cuaderno de escritura.'
-      : item.slug==='volver-a-buscarte'
       ? 'Teatro especulativo, mito de Orfeo, identidad, memoria y representación.'
       : 'Cuaderno de investigación privado.';
     info.append(count,title,caption);
@@ -493,7 +490,6 @@ function showProjects(rows){
       'alquimia':['alquimia-portada.svg','Horno alquímico, crisol y recipientes de vidrio'],
       'el-carpintero':['el-carpintero.svg','Grabado de una mesa y dos sillas'],
       'volver-a-buscarte':['volver-a-buscarte.webp','Grabado de un reencuentro a través de un telón'],
-      'volver-a-buscarte':['volver-a-buscarte.svg','Grabado de dos figuras entre cortinas teatrales'],
       'garay':['garay-portada.svg','Retrato del protagonista de Garay en un paisaje nevado']
     };
     if (artwork[item.slug]) {
