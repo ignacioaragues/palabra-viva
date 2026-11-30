@@ -154,7 +154,7 @@ function createItem(entry){
   if(byline)heading.after(element('p','study-reference-byline',byline));
   const detail=entry.theatre;
   if(detail||entry.why||entry.access){const box=element('details','study-reference-details');box.append(element('summary','','Ver ficha de lectura ↓'));
-   for(const [label,value] of [['Sinopsis',detail?.synopsis],['Pasajes o escenas',detail?.scenes],['Técnica',detail?.technique],[slug==='volver-a-buscarte'?'Pregunta de lectura':'Aplicación a El carpintero',detail?.application||entry.why],['Acceso / estado de verificación',entry.access]]){if(!value)continue;box.append(element('strong','',label),element('p','',value));}card.append(box);}
+   for(const [label,value] of [['Sinopsis',detail?.synopsis],['Pasajes o escenas',detail?.scenes],['Técnica',detail?.technique],[slug==='volver-a-buscarte'?'Pregunta de lectura':slug==='volver-a-buscarte'?'Interés para la investigación':'Aplicación a El carpintero',detail?.application||entry.why],['Acceso / estado de verificación',entry.access]]){if(!value)continue;box.append(element('strong','',label),element('p','',value));}card.append(box);}
  }
  const controls=element('div','study-inventory-actions');
  const status=element('select');status.setAttribute('aria-label','Estado de lectura de '+itemTitle(entry));
