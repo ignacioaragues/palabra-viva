@@ -1534,6 +1534,136 @@ export const passages = [
     "«Mayoriano lo será. Pero recordaré brevemente unas pocas cosas. Desde que Teodosio restituyó los derechos comunes al hermano del fundador, expulsado aquel cuya garganta estranguló la mano que luego se volvería contra sí misma, mi Galia sigue siendo desconocida para los señores del mundo y sirve sin conocerlos. Desde entonces se perdió mucho, porque, encerrado el príncipe, quienquiera que fuese, las diversas regiones del desdichado mundo solían sufrir devastación. ¿Qué vida podía agradar cuando había que gobernar al gobernante? Despreciada durante tantos años, la nobleza yacía postrada. La república dio al valiente la envidia como recompensa. Nuestro príncipe corrige todo esto y, agregando fuerzas de los pueblos a las tuyas, llega a una guerra por medio de guerras; pues el mayor esfuerzo ha sido marchar, no combatir. ¿Por qué gastamos tiempo en palabras? Llega y vence». Terminada con tal discurso la asamblea, mientras el metal servía a las palabras de la diosa, las hermanas concordes hilaron hebras de oro."
   ],
   "note": "Selección discontinua: el primer bloque continúa la noticia de la muerte de Aecio; en el segundo habla África sobre Genserico, no sobre Atila. Scythicam feritatem es una imagen retórica aplicada a los vándalos y no una clasificación étnica fiable. En el tercer bloque habla Roma a África. El difícil período sobre Teodosio y el hermano del fundador queda marcado para revisión; se conserva el texto de Anderson. La contraposición entre gobernar y tener que gobernar al gobernante resulta pertinente para estudiar la legitimidad política. Traducción propia en prosa, primera versión revisable. Cotejo completo del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-iv-majorian-preface",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "El poeta ante el emperador: gratitud y clemencia",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen IV, vv. 1–18; V, vv. 1–12",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson (1936) · texto latino en Wikisource",
+  "latin": [
+    "Tityrus ut quondam patulae sub tegmine fagi\nvolveret inflatos murmura per calamos,\npraestitit adflicto ius vitae Caesar et agri,\nnec stetit ad tenuem celsior ira reum;\nsed rus concessum dum largo in principe laudat,\ncaelum pro terris rustica Musa dedit;\nnec fuit inferius Phoebeia dona referre:\nfecerat hic dominum, fecit et ille deum.",
+    "et tibi, Flacce, acies Bruti Cassique secuto\ncarminis est auctor qui fuit et veniae.\nsic mihi diverso nuper sub Marte cadenti\niussisti invicto, victor, ut essem animo,\nserviat ergo tibi servati lingua poetae\natque meae vitae laus tua sit pretium,\nnon ego mordaci fodiam modo dente Maronem\nnec civem carpam, terra Sabella, tuum.\nres minor ingenio nobis, sed Caesare maior;\nvincant eloquio, dummodo nos domino.",
+    "Concipe praeteritos, respublica, mente triumphos:\nimperium iam consul habet, quem purpura non plus\nquam lorica operit, cuius diademata frontem\nnon luxu sed lege tegunt, mentisque laborum\npost palmam palmata venit; decora omnia regni\naccumulant fasces et princeps consule crescit,\npersonat ergo tuum caelo, rure, urbibus, undis\nexsultans Europa sophos, quod rector habens,\nvictor qui fueras, fateor, trepidaverat orbis\ndum non vis vicisse tibi nimioque pudore\nquod regnum mereare doles tristique repulsa\nnon moderanda subis quae defendenda putasti."
+  ],
+  "spanish": [
+    "Para que Títiro pudiera antaño, bajo la sombra de una haya extendida, modular sus murmullos en las cañas que soplaba, César concedió al afligido el derecho a la vida y a su campo, y su excelsa ira no se detuvo ante un acusado de tan poca importancia. Pero mientras alaba en el generoso príncipe el campo concedido, la Musa rústica le dio el cielo a cambio de la tierra. No fue inferior la devolución de los dones de Febo: uno había hecho de él un propietario, el otro hizo de aquel un dios.",
+    "También para ti, Flaco, que seguiste las filas de Bruto y Casio, fue inspirador de tus versos quien te otorgó el perdón. Así a mí, caído hace poco bajo las armas del bando contrario, tú, vencedor, me ordenaste conservar el ánimo invicto. Sirva, pues, a ti la lengua del poeta salvado, y sea tu alabanza el precio de mi vida. No heriré ahora con diente mordaz a Marón, ni censuraré a tu ciudadano, tierra sabelia. Somos inferiores en talento, pero superiores por nuestro César: que nos venzan en elocuencia, con tal de que nosotros los venzamos por nuestro señor.",
+    "Recuerda, república, tus triunfos pasados: posee ahora el imperio un cónsul a quien la púrpura no cubre más que la coraza, cuya frente corona la diadema por ley y no por lujo, y a cuyos trabajos, tras la palma, sigue la toga triunfal. Los fasces acumulan todos los honores del reino y el príncipe se engrandece con el consulado. Europa exultante hace resonar tu aclamación por cielo, campos, ciudades y mares. Confieso que el mundo había temblado, aun teniéndote por gobernante y vencedor, mientras no querías haber vencido para ti y, por excesivo pudor, te dolía merecer el poder y, rechazándolo con tristeza, no asumías el gobierno de aquello que habías considerado digno de defensa."
+  ],
+  "note": "IV recurre a Virgilio y Horacio como precedentes de la poesía escrita tras recibir clemencia del vencedor. Sidonio reconoce su posición dependiente del príncipe. El comienzo de V utiliza el tópico de la recusatio imperii, rechazo del poder como señal de merecimiento. El referente de mentisque laborum es difícil en la transcripción digital; se ofrece una versión contextual provisional. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-vi-wisdom",
+  "reference": "r033",
+  "period": "456 · Prólogo al panegírico de Avito",
+  "title": "La sabiduría como condición de la victoria",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen VI, vv. 15–20 y 29–36",
+  "source": "https://readancienttexts.com/sidonius_apollinaris/carmina/1",
+  "sourceLabel": "Read Ancient Texts · texto latino, Carmen VI",
+  "latin": [
+    "sed te, cum trepidum spectaret Flegra Tonantem,\nimpulit excussam vertice ruptus apex:\ncumque deos solae traherent in proelia vires,\nconfusum valde te sine robur erat:\nprotulit ut mox te patrius, Sapientia, vertex,\ntum mage vicerunt, te cum habuere dei.",
+    "hinc sese ad totam genetricem transtulit Orpheus\net docuit chordas dicere Calliopam.\nassurrexerunt Musae sub laude sororis\net placuit divae carmine plus pietas.\nquod si maternas laudes cantasse favori est\nnec valeo priscas aequiperare fides,\npublicus hic pater est, vovi cui carmen, Avitus:\nmateria est maior, si mihi Musa minor."
+  ],
+  "spanish": [
+    "Pero a ti, cuando Flegra contemplaba al Tonante tembloroso, te lanzó la cabeza hendida, expulsándote de su cima. Y mientras las solas fuerzas arrastraban a los dioses al combate, sin ti su vigor estaba sumido en gran confusión. En cuanto la cabeza de tu padre te dio a luz, Sabiduría, los dioses vencieron con mayor facilidad, pues ya te tenían.",
+    "De allí Orfeo pasó a celebrar por entero a su madre y enseñó a las cuerdas a cantar a Calíope. Las Musas se levantaron al oír la alabanza de su hermana, y agradó a la diosa más la piedad filial que el canto. Si cantar las alabanzas de la madre merece favor y yo no puedo igualar las antiguas liras, este es el padre público al que he consagrado mi poema, Avito: mayor es mi materia, aunque menor sea mi Musa."
+  ],
+  "note": "Selección discontinua: el nacimiento de Palas ilustra la necesidad de inteligencia para que la fuerza triunfe; la conclusión traslada la piedad de Orfeo a la alabanza política de Avito. Se usa otra transcripción porque Wikisource reproduce por error el Carmen IV bajo el encabezamiento del VI. No se ha traducido aquí todo el prólogo. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-v-rivalry-majorian",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "El temor a un rival destinado al imperio",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen V, vv. 253–274 (hasta ut regnet victurus erit)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson (1936) · texto latino en Wikisource",
+  "latin": [
+    "iam prope post animam, tales te teste fugavit\net laudante viros, quisnam ferat? omnia tecum,\nte sine multa facit, pugnant pro principe cuncti:\nquam timeo, ne iam iste sibi! si regna tenebit,\nhuic vincis, quodcumque domas. nil fata relinquunt\nhic medium: percussor enim si respuis esse,\nservus eris.",
+    "certe recto si tramite servat\nsidera Chaldaeus, novit si gramina Colchus,\nfulgura si Tuscus, si Thessalus elicit umbras,\nsi Lyciae sortes sapiunt, si nostra volatu\nfata locuntur aves, doctis balatibus Hammon\nsi sanctum sub Syrte gemit, si denique verum,\nPhoebe, Themis, Dodona, canis, post tempora nostra\nIulius hic Augustus erit.",
+    "coniunctus amore\npraeterea est iuveni, grandis quem spiritus armat\nregis avi. quo te vertas? ad culmina mundi\nhic fatum fert, ambo animum, consurge simulque\naggredere ignaros, neutrum mactare valebis,\nsi iubeas utrumque mori; sed necte dolosas\nblanditias uni, ferro tamen iste petatur.\nquid loquor incassum? nihil est quod tanta cavemus:\nut regnet victurus erit!"
+  ],
+  "spanish": [
+    "Casi después de haber perdido la vida conservan su ánimo. Ante tus ojos y con tu alabanza ha puesto en fuga a tales hombres: ¿quién lo soportaría? Todo lo hace contigo, y mucho sin ti. Todos combaten por el príncipe: ¡cuánto temo que este ya combata por sí mismo! Si llega a poseer el poder, para él vencerás cuanto sometas. Los hados no dejan aquí término medio: si rehúsas ser su verdugo, serás su siervo.",
+    "Si el caldeo observa correctamente los astros, si el de Cólquide conoce las hierbas, si el etrusco conoce los rayos y el tesalio convoca las sombras, si los oráculos de Licia son sabios y las aves anuncian con su vuelo nuestros destinos, si Amón, bajo la Sirte, proclama cosas sagradas mediante sus doctos balidos, si finalmente Febo, Temis y Dodona cantáis la verdad, después de nuestro tiempo este Julio será Augusto.",
+    "Además, está unido por afecto a un joven a quien anima el gran espíritu de su abuelo, un rey. ¿Adónde te volverás? Este lleva el destino hacia las alturas del mundo, ambos llevan la ambición. Levántate y acomete a los dos desprevenidos. No podrás matar a ninguno si ordenas que mueran ambos: trama halagos engañosos para uno, pero que el hierro busque a este. ¿Por qué hablo en vano? De nada sirven tantas precauciones: vivirá para reinar."
+  ],
+  "note": "Continuación de la voz femenina que teme por Gaudencio. La primera oración comienza antes del extracto; se traduce su final con el contexto de los francos vencidos. El error digital vineis se regulariza como vincis. El verso 274 se comparte con el fragmento siguiente sin repetir Commotus in iras. La predicción pertenece al artificio encomiástico, no es testimonio de una profecía histórica. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-vii-treaty-rome",
+  "reference": "r033",
+  "period": "456 · Panegírico de Avito",
+  "title": "Entre la embajada y el saqueo de Roma",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen VII, vv. 388–397 y 437–449",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson (1936) · texto latino en Wikisource",
+  "latin": [
+    "Ut primum ingesti pondus suscepit honoris,\nlegas qui veniam poscant, Alamanne, furori,\nSaxonis incursus cessat, Chattumque palustri\nalligat Albis aqua; vixque hoc ter menstrua totum\nluna videt, iamque ad populos ac rura feroci\ntenta Getae pertendit iter, qua pulsus ab aestu\nOceanus refluum spargit per culta Garunnam;\nin flumen currente mari transcendit amarus\nblanda fluenta latex, fluviique impacta per alveum\nsalsa peregrinum sibi navigat unda profundum.",
+    "haud secus insertis ad pulvinaria palmis\nRomulus et Tatius foedus iecere, parentum\ncum ferro et rabidis cognato in Marte maritis\nHersilia inseruit Pallantis colle Sabinas.",
+    "Interea incautam furtivis Vandalus armis\nte capit, infidoque tibi Burgundio ductu\nextorquet trepidas mactandi principis iras.\nheu facinus! in bella iterum quartosque labores\nperfida Elisseae crudescunt classica Byrsae.\nnutristis quod, fata, malum? conscenderat arces\nEuandri Massyla phalanx montesque Quirini\nMarmarici pressere pedes rursusque revexit\nquae captiva dedit quondam stipendia Barce."
+  ],
+  "spanish": [
+    "Apenas asumió el peso del honor que se le había impuesto, envías, alamán, embajadores que pidan perdón por tu furor; cesa la incursión del sajón y el Elba retiene al cato con su agua pantanosa. Apenas ve la luna tres veces el mes completo, y ya dirige su camino hacia los pueblos y campos poseídos por el feroz godo, por donde el océano, impulsado por la marea, esparce sobre los cultivos el Garona que refluye. Al avanzar el mar por el río, el agua amarga invade la corriente dulce y la ola salada, lanzada por el cauce fluvial, navega por una profundidad que le es extraña.",
+    "No de otro modo Rómulo y Tacio concertaron un tratado, juntando las manos ante los lechos sagrados, cuando, entre el hierro de los padres y los maridos enfurecidos en una guerra entre parientes, Hersilia interpuso a las sabinas en la colina de Palante.",
+    "Entretanto el vándalo te captura desprevenida con armas furtivas, y el burgundio, con una conducción desleal, arranca de ti el furor temeroso de dar muerte al príncipe. ¡Qué crimen! De nuevo se enardecen para la guerra y una cuarta lucha las trompetas pérfidas de la Birsa de Elisa. ¿Qué mal habéis alimentado, hados? La falange masila había subido a las fortalezas de Evandro, los pies marmáricos habían hollado los montes de Quirino, y Barce se llevó de nuevo los tributos que en otro tiempo había entregado cautiva."
+  ],
+  "note": "Dos puentes narrativos de la embajada de Avito. El exemplum de Rómulo y Tacio interpreta las manos unidas como reconciliación fundacional. El vándalo es Genserico; la cuarta guerra evoca las tres guerras púnicas, no una enumeración cronológica literal. La atribución de responsabilidad burgundia no se toma como prueba independiente. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-vii-avitus-election",
+  "reference": "r033",
+  "period": "456 · Proclamación de Avito",
+  "title": "La patria ordena al emperador que mande",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen VII, vv. 518–571 (desde Dixit hasta liber ero)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson (1936) · texto latino en Wikisource",
+  "latin": [
+    "Dixit pariterque in verba petita\ndat sanctam cum fratre fidem, discedis, Avite,\nmaestus, qui Gallos scires non posse latere\nquod possint servire Getae te principe, namque\ncivibus ut patuit trepidis te foedera ferre,\noccurrunt alacres ignaroque ante tribunal\nsternunt; utque satis sibimet numerosa coisse\nnobilitas visa est, quam saxa nivalia Cotti\ndespectant, variis nec non quam partibus ambit\nTyrrheni Rhenique liquor, vel longa Pyrenei\nquam iuga ab Hispano seclusam iure cohercent,\naggreditur nimio curarum pondere tristem\ngaudens turba virum.",
+    "procerum tum maximus unus,\ndignus qui patriae personam sumeret, infit:\nquam nos per varios dudum fortuna labores\nprincipe sub puero Iacens terat aspera rebus,\nfors longum, dux magne, queri, cum quippe dolentum\nmaxima pars fueris, patriae dum vulnera lugens\nsollicitudinibus vehementibus exagitaris.\nhas nobis inter clades ac funera mundi\nmors vixisse fuit. sed dum per verba parentum\nignavas colimus leges sanctumque putamus\nrem veterem per damna sequi, portavimus umbram\nimperii, generis contenti ferre vetusti\net vitia ac solitam vestiri murice gentem\nmore magis quam iure pati.",
+    "promptissima nuper\nfulsit condicio proprias qua Gallia vires\nexsereret, trepidam dum Maximus occupat urbem;\norbem sat potuit, si te sibi tota magistro\nregna reformasset. quis nostrum Belgica rura,\nlitus Aremorici, Geticas quis moverit iras,\nnon latet: his tantis tibi cessimus, inclite, bellis,\nnunc iam summa vocant; dubio sub tempore regnum\nnon regit ignavus, postponitur ambitus omnis\nultima cum claros quaerunt: post damna Ticini\nac Trebiae trepidans raptim respublica venit\nad Fabium; Cannas celebres Varrone fugato\nScipiadumque etiam turgentem funere Poenum\nLivius electus fregit.",
+    "captivus, ut aiunt,\norbis in urbe iacet; princeps perit, hic caput omne\nnunc habet imperium, petimus, conscende tribunal,\nerige collapsos; non hoc modo tempora poscunt,\nut Romam plus alter amet. nec forte reare\nte regno non esse parem: cum Brennica signa\nTarpeium premerent, scis, tum respublica nostra\ntota Camillus erat, patriae qui debitus ultor\ntexit fumantes hostili strage favillas.",
+    "non tibi centurias aurum populare paravit,\nnec modo venales numerosoque asse redemptae\nconcurrunt ad puncta tribus; suffragia mundi\nnullus emit. pauper legeris; quod sufficit unum,\nes meritis dives, patriae cur vota moraris,\nquae iubet ut iubeas? haec est sententia cunctis:\nsi dominus fis, liber ero."
+  ],
+  "spanish": [
+    "Dijo esto y, junto a su hermano, empeña solemnemente su palabra en los términos solicitados. Te retiras, Avito, entristecido, pues sabías que no podía ocultarse a los galos que los godos podían servir siendo tú emperador. En efecto, al saber los ciudadanos temerosos que traías un tratado, salen alegres a tu encuentro y, sin que lo supieras, se postran ante el tribunal. Cuando la nobleza considera reunido un número suficiente de los suyos —aquella sobre la que se alzan las cumbres nevadas de los Alpes Cocios, que circundan por diversos lados las aguas del Tirreno y del Rin, y que separan del dominio hispano las largas crestas del Pirineo—, la multitud gozosa se acerca al hombre triste por el peso excesivo de sus preocupaciones.",
+    "Entonces uno de los principales, el más distinguido y digno de asumir la persona de la patria, habla: «Cuánto nos ha triturado la áspera fortuna a través de diversas pruebas bajo un príncipe niño sería quizá largo de lamentar, gran general, pues tú has sido el primero entre los afligidos, agitado por graves preocupaciones al deplorar las heridas de la patria. Entre estas calamidades y los funerales del mundo, vivir ha sido para nosotros morir. Pero, mientras venerábamos leyes inertes por respeto a las palabras de nuestros padres y considerábamos sagrado seguir el orden antiguo aun a costa de pérdidas, hemos llevado la sombra del Imperio, contentos de soportar los vicios del antiguo linaje y de tolerar, más por costumbre que por derecho, a la familia habituada a vestir la púrpura.",
+    "Hace poco brilló una ocasión propicia para que la Galia desplegara sus propias fuerzas, cuando Máximo ocupó la Urbe aterrorizada. Hubiera podido salvar el mundo si hubiese restaurado todo el reino teniéndote por general. No se ignora quién de nosotros ha perturbado los campos belgas, la costa armoricana o suscitado la ira goda: en guerras tan grandes te hemos cedido el primer lugar. Ahora te llama el poder supremo. En tiempos de incertidumbre no gobierna un indolente; toda ambición se deja de lado cuando el peligro extremo exige hombres ilustres. Tras las derrotas del Tesino y del Trebia, la república aterrorizada recurrió a Fabio; elegido Livio, quebrantó al cartaginés que se jactaba de Cannas, de la huida de Varrón y de la muerte de los Escipiones.",
+    "El mundo, según dicen, yace cautivo en la Urbe. El príncipe ha muerto; aquí tiene ahora el Imperio toda su cabeza. Te pedimos que subas al tribunal y levantes a los caídos. No exigen estos tiempos que otro ame más a Roma. No creas que eres indigno del poder: cuando las enseñas de Breno oprimían la roca Tarpeya, bien sabes que toda nuestra república era Camilo, quien, vengador debido a la patria, cubrió las cenizas humeantes con la derrota del enemigo.",
+    "No te ha procurado el oro las centurias populares, ni acuden ahora a votar las tribus venales, compradas con abundante dinero. Nadie ha comprado los sufragios del mundo. Eres elegido pobre y basta una cosa: eres rico en méritos. ¿Por qué demoras los votos de la patria, que te ordena que ordenes? Esta es la opinión de todos: si tú llegas a ser señor, yo seré libre»."
+  ],
+  "note": "Adopta si dominus fis de MQDQ, frente a iis de la transcripción de Anderson en Wikisource. El discurso atribuido al portavoz de la Galia es retórico; la paradoja final contrapone el dominio del príncipe legítimo y la libertad del cuerpo político. La expresión iure frente a more juzga la sucesión imperial desde la perspectiva de la aristocracia gala. El fragmento comienza a mitad de 518 y acaba a mitad de 571 para no repetir los versos vecinos. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-vii-avitus-acclamation",
+  "reference": "r033",
+  "period": "456 · Proclamación de Avito",
+  "title": "La aclamación de Avito y la promesa de restauración",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen VII, vv. 571–602 (desde Fragor)",
+  "source": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1851794",
+  "sourceLabel": "Musisque Deoque · texto latino",
+  "latin": [
+    "Fragor atria complet\nVgerni, quo forte loco pia turba senatus\nDetulerat uim, uota, preces. Locus, hora diesque\nDicitur imperio felix, ac protinus illic\nNobilium excubias gaudens sollertia mandat.",
+    "Tertia lux refugis Hyperiona fuderat astris:\nConcurrunt proceres ac milite circumfuso\nAggere composito statuunt ac torque coronant\nCastrensi maestum donantque insignia regni;\nNam prius induerat solas de principe curas.\nHaud alio quondam uultu Tirynthius heros\nPondera suscepit caeli simul atque nouercae,\nCum Libyca se rupe Gigas subduceret et cum\nTutior Herculeo sedisset machina dorso.",
+    "Hunc tibi, Roma, dedi, patulis dum Gallia campis\nIntonat Augustum plausu faustumque fragorem\nPortat in exsanguem Boreas iam fortior Austrum.\nHic tibi restituet Libyen per uincula quarta,\nEt cuius solum amissas post saecula multa\nPannonias reuocauit iter, iam credere promptum est\nQuid faciat bellis. O quas tibi saepe iugabit\nInflictis gentes aquilis, qui maxima regni\nOmina priuatus fugit, cum forte uianti\nExcuteret praepes plebeium motus amictum!",
+    "Laetior at tanto modo principe, prisca deorum,\nRoma, parens, attolle genas ac turpe ueternum\nDepone; en princeps faciet iuuenescere maior,\nQuam pueri fecere senem. Finem pater ore\nVix dederat, plausere dei fremitusque cucurrit\nConcilio. Felix tempus neuere sorores\nimperiis, Auguste, tuis et consulis anno\nfulua uolubilibus duxerunt saecula pensis."
+  ],
+  "spanish": [
+    "Un estrépito llena los atrios de Ugerno, lugar al que había llevado la piadosa multitud del Senado su presión, sus votos y sus ruegos. Se proclaman favorables al Imperio el lugar, la hora y el día, e inmediatamente el celo gozoso de los nobles dispone allí una guardia.",
+    "La tercera aurora había derramado la luz de Hiperión mientras huían los astros. Acuden los principales y, rodeados de soldados, colocan al entristecido Avito sobre un estrado preparado, lo coronan con un collar militar y le entregan las insignias del poder; pues antes solo se había revestido de las preocupaciones del príncipe. No con otro semblante había asumido antaño el héroe tirintio el peso del cielo y de su madrastra, cuando el gigante se apartó de la roca libia y la máquina del mundo descansó más segura sobre la espalda de Hércules.",
+    "Este te he dado, Roma, mientras la Galia aclama al Augusto con estruendo en sus extensas llanuras y el Bóreas, ya más fuerte, lleva el clamor propicio al austro exangüe. Este te devolverá Libia sometida por cuarta vez; si su solo viaje recuperó para ti las Panonias perdidas después de tantos siglos, es fácil creer qué hará en la guerra. ¡A cuántos pueblos someterá con tus águilas aquel que, siendo particular, rehuía los mayores presagios del poder, cuando un ave veloz sacudió su manto plebeyo mientras viajaba!",
+    "Más alegre ahora con tan gran príncipe, Roma, antigua madre de los dioses, alza el rostro y abandona tu vergonzoso letargo: he aquí que un príncipe de edad madura hará rejuvenecer a aquella a quien los niños hicieron envejecer. Apenas había terminado de hablar el padre, aplaudieron los dioses y corrió un murmullo por la asamblea. Las hermanas hilaron un tiempo feliz para tus gobiernos, Augusto, y para tu año consular sacaron de sus ruecas edades doradas."
+  ],
+  "note": "Ugernum corresponde a Beaucaire. El torques militar remite al ritual de aclamación, no a la diadema pontificia. Júpiter cierra su relato; la promesa de recuperar África es propaganda prospectiva, no un hecho cumplido. El pasaje de las Panonias debe leerse con cautela y compararse con Marcelino. Se adopta Vgerni de MQDQ; los dos versos finales se contrastan con Anderson. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
 }
 ];
 
