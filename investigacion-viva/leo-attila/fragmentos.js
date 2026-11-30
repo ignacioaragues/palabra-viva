@@ -1687,6 +1687,114 @@ export const passages = [
     "Y puesto que has llegado como única esperanza para una situación demasiado fatigada, te rogamos que socorras nuestras ruinas y, al pasar, vencedor, mires a tu Lyon: quebrantada tras trabajos excesivos, te pide reposo. Devuelve el ánimo a aquella a quien das la paz."
   ],
   "note": "Los scrinia sacra pertenecen a la administración imperial, no a la cancillería pontificia. El mediador y Pedro aparecen en el elogio de los funcionarios de Mayoriano: el emperador puede hablar por la boca de otro. El poeta pasa del encomio a la petición en favor de Lyon, de modo que el discurso de alabanza funciona también como negociación. El corte termina en la primera parte de v. 579; no se traduce el símil agrícola siguiente. Traducción propia en prosa, primera versión revisable."
+},
+{
+  "id": "sidonius-letters-theodoric-court",
+  "reference": "r034",
+  "period": "Siglo V · Corte de Teodorico II",
+  "title": "La jornada del rey: religión, audiencias y embajadas",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae I.2.4, 6, 8–9 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino en Wikisource",
+  "latin": [
+    "si actionem diuturnam, quae est forinsecus exposita, perquiras: antelucanos sacerdotum suorum coetus minimo comitatu expetit, grandi sedulitate veneratur. quamquam, si sermo secretus, possis animo advertere, quod servet istam pro consuetudine potius quam pro ratione reverentiam. reliquum mane regni administrandi cura sibi deputat. circumsistit sellam comes armiger; pellitorum turba satellitum ne absit, admittitur, ne obstrepat, eliminatur, sicque pro foribus immurmurat exclusa velis, inclusa cancellis.",
+    "inter haec intromissis gentium legationibus audit plurima, pauca respondet; si quid tractabitur, differt; si quid expedietur, accelerat. hora est secunda: surgit e solio aut thesauris inspiciendis vacaturus aut stabulis.",
+    "si in convivium venitur, quod quidem diebus profestis simile privato est, non ibi inpolitam congeriem liventis argenti mensis cedentibus suspiriosus minister imponit; maximum tunc pondus in verbis est, quippe cum illic aut nulla narrentur aut seria. toreumatum peripetasmatumque modo conchyliata profertur supellex, modo byssina. cibi arte, non pretio placent, fercula nitore, non pondere. scyphorum paterarumque raras oblationes facilius est ut accuset sitis quam recuset ebrietas.",
+    "quid multis? videas ibi elegantiam Graecam abundantiam Gallicanam celeritatem Italam, publicam pompam privatam diligentiam regiam disciplinam. de luxu autem illo sabbatario narrationi meae supersedendum est, qui nec latentes potest latere personas.",
+    "cum ludendum est, regiam sequestrat tantisper severitatem, hortatur ad [ludum] libertatem communionemque. dicam quod sentio: timet timeri. denique oblectatur commotione superati et tum demum credit sibi non cessisse collegam, cum fidem fecerit victoriae suae bilis aliena. quodque mirere, saepe illa laetitia minimis occasionibus veniens ingentium negotiorum merita fortunat. tunc petitionibus diu ante per patrociniorum naufragia iactatis absolutionis subitae portus aperitur.",
+    "tunc etiam ego aliquid obsecraturus feliciter vincor, quando mihi ad hoc tabula perit, ut causa salvetur.",
+    "circa nonam recrudescit moles illa regnandi. redeunt pulsantes, redeunt summoventes, ubique litigiosus fremit ambitus, qui tractus in vesperam cena regia interpellante rarescit et per aulicos deinceps pro patronorum varietate dispergitur, usque ad tempus concubiae noctis excubaturus."
+  ],
+  "spanish": [
+    "Si preguntas por su actividad diaria, la que se manifiesta públicamente, acude antes del amanecer a las reuniones de sus sacerdotes con un séquito muy reducido y los venera con gran diligencia. Aunque, si la conversación es privada, puedes advertir que guarda esa reverencia más por costumbre que por convicción razonada. Dedica el resto de la mañana al cuidado del gobierno. Un compañero armado custodia su asiento; se admite a la multitud de guardias vestidos de pieles para que no esté ausente, pero se la hace salir para que no estorbe con su ruido. Así murmura ante las puertas, excluida por cortinas y encerrada tras cancelas.",
+    "Entretanto, admitidas las embajadas de los pueblos, escucha mucho y responde poco; si algo requiere deliberación, lo aplaza; si puede resolverse, lo acelera. Llega la segunda hora: se levanta del trono para dedicarse a inspeccionar los tesoros o los establos.",
+    "Cuando se pasa al banquete, que en los días ordinarios se asemeja al de un particular, ningún servidor jadeante coloca sobre mesas que ceden bajo el peso una tosca acumulación de plata ennegrecida. El mayor peso corresponde entonces a las palabras: allí no se cuenta nada o se cuentan cosas serias. Se presenta un ajuar que alterna los adornos teñidos de púrpura, como los relieves y tapices, con los tejidos de lino fino. Los alimentos agradan por su preparación, no por su precio; las fuentes, por su brillo, no por su peso. Las copas y páteras se ofrecen tan raras veces que es más probable que la sed proteste que la embriaguez las rehúse.",
+    "¿Para qué extenderme? Allí verías elegancia griega, abundancia gala, prontitud italiana, magnificencia pública, diligencia privada y disciplina regia. Pero debo omitir en mi relato aquel lujo del sábado, que no puede pasar inadvertido ni siquiera a quienes permanecen apartados.",
+    "Cuando llega el momento de jugar, depone por un instante la severidad regia y exhorta a la libertad y al trato entre iguales. Diré lo que siento: teme ser temido. Le divierte la agitación del vencido y solo entonces cree que su compañero no le ha dejado ganar, cuando la irritación ajena da fe de su victoria. Y, cosa admirable, a menudo aquella alegría nacida de ocasiones insignificantes favorece la suerte de asuntos importantísimos. Entonces se abre el puerto de una resolución inesperada para peticiones que llevaban largo tiempo zarandeadas por los naufragios de los patrocinios.",
+    "También entonces yo, cuando voy a solicitar algo, soy felizmente vencido: pierdo en el tablero para que se salve mi causa.",
+    "Hacia la novena hora recrudece aquella carga de reinar. Regresan los que llaman, regresan quienes los apartan; por todas partes resuena el tumulto litigioso de los solicitantes. Prolongado hasta la tarde, disminuye cuando interviene la cena regia y después se dispersa entre los cortesanos según la diversidad de los patronos, para continuar su vigilia hasta la hora del primer sueño."
+  ],
+  "note": "Se trata de Teodorico II, no de Atila. El retrato favorable es una construcción de Sidonio y no una descripción extensible sin más a las cortes hunas. La segunda y la novena son horas romanas variables según la estación. El tablero ofrece un caso documentado de sociabilidad cortesana empleada como acceso informal al soberano. Se conserva la marca editorial [ludum]. Traducción propia, primera versión revisable; cotejo del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-letters-arvandus",
+  "reference": "r034",
+  "period": "c. 469 · Roma y Galia",
+  "title": "El tratado como problema de lealtad y jurisdicción",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae I.7.4–5 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino en Wikisource",
+  "latin": [
+    "interea legati provinciae Galliae, Tonantius Ferreolus praefectorius, Afranii Syagrii consulis e filia nepos, Thaumastus quoque et Petronius, maxima rerum verborumque scientia praediti et inter principalia patriae nostrae decora ponendi, praevium Arvandum publico nomine accusaturi cum gestis decretalibus insequuntur.",
+    "qui inter cetera, quae sibi provinciales agenda mandaverant, interceptas litteras deferebant, quas Arvandi scriba correptus dominum dictasse profitebatur. haec ad regem Gothorum charta videbatur emitti, pacem cum Graeco imperatore dissuadens, Britannos super Ligerim sitos impugnari oportere demonstrans, cum Burgundionibus iure gentium Gallias dividi debere confirmans, et in hunc ferme modum plurima insana, quae iram regi feroci, placido verecundiam inferrent.",
+    "hanc epistulam laesae maiestatis crimine ardere iurisconsulti interpretabantur."
+  ],
+  "spanish": [
+    "Entretanto los delegados de la provincia de Galia, Tonancio Ferreolo, antiguo prefecto y nieto por parte de hija del cónsul Afranio Siagrio, así como Taumasto y Petronio, dotados de grandísimo conocimiento de los asuntos y de las palabras y dignos de contarse entre los principales ornamentos de nuestra patria, siguen a Arvando, que había partido antes, llevando documentos oficiales para acusarlo en nombre de la comunidad.",
+    "Entre otras cosas que los provinciales les habían encargado gestionar, llevaban unas cartas interceptadas que el escriba de Arvando, una vez detenido, declaraba haber sido dictadas por su señor. Aparentemente se enviaba aquel escrito al rey de los godos: desaconsejaba la paz con el emperador griego, sostenía que se debía atacar a los britanos establecidos junto al Loira, afirmaba que las Galias debían dividirse con los burgundios conforme al derecho de gentes, y contenía muchas otras insensateces semejantes, que provocarían ira en un rey feroz y vergüenza en uno apacible.",
+    "Los jurisconsultos interpretaban que aquella carta estaba incursa en el delito de lesa majestad."
+  ],
+  "note": "El emperador griego es Antemio; el rey godo es Eurico. Iure gentium no equivale al derecho internacional moderno. Sidonio refiere el contenido de una carta incriminatoria, no la reproduce literalmente; su presentación está condicionada por su posición aristocrática y su amistad con Arvando. El último enunciado se conserva según la edición digital ardere; Monumenta transmite ardenter. La comparación con Honoria debe distinguir las circunstancias y la naturaleza de cada fuente. Traducción propia, primera versión revisable; cotejo del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-letters-basilius",
+  "reference": "r034",
+  "period": "c. 474–475 · Galia",
+  "title": "Conservar por la fe lo perdido por el tratado",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VII.6.4, 6–10 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino en Wikisource",
+  "latin": [
+    "Evarix, rex Gothorum, quod limitem regni sui rupto dissolutoque foedere antiquo vel tutatur armorum iure vel promovet, nec nobis peccatoribus hic accusare nec vobis sanctis hic discutere permissum est.",
+    "sed, quod fatendum est, praefatum regem Gothorum, quamquam sit ob virium merita terribilis, non tam Romanis moenibus quam legibus Christianis insidiaturum pavesco. tantum, ut ferunt, ori, tantum pectori suo catholici mentio nominis acet, ut ambigas ampliusne suae gentis an suae sectae teneat principatum.",
+    "ad hoc armis potens acer animis alacer annis hunc solum patitur errorem, quod putat sibi tractatuum consiliorumque successum tribui pro religione legitima, quem potius assequitur pro felicitate terrena.",
+    "propter quod discite cito catholici status valetudinem occultam, ut apertam festinetis adhibere medicinam. Burdegala, Petrogorii, Ruteni, Lemovices, Gabalitani, Helusani, Vasates, Convenae, Auscenses, multoque iam maior numerus civitatum summis sacerdotibus ipsorum morte truncatus nec ullis deinceps episcopis in defunctorum officia suffectis, per quos utique minorum ordinum ministeria subrogabantur, latum spiritalis ruinae limitem traxit.",
+    "nulla in desolatis cura dioecesibus parochiisque. videas in ecclesiis aut putres culminum lapsus aut valvarum cardinibus avulsis basilicarum aditus hispidorum veprium fruticibus obstructos. ipsa, pro dolor, videas armenta non modo semipatentibus iacere vestibulis sed etiam herbosa viridantium altarium latera depasci. sed iam nec per rusticas solum solitudo parochias: ipsa insuper urbanarum ecclesiarum conventicula rarescunt.",
+    "quid enim fidelibus solacii superest, quando clericalis non modo disciplina verum etiam memoria perit? equidem cum clericus quisque defungitur, si benedictione succidua non accipiat dignitatis heredem, in illa ecclesia sacerdotium moritur, non sacerdos. atque ita quid spei restare pronunties, ubi facit terminus hominis finem religionis?",
+    "tu sacratissimorum pontificum, Leontii Fausti Graeci, urbe ordine caritate medius inveniris; per vos mala foederum currunt, per vos regni utriusque pacta condicionesque portantur. agite, quatenus haec sit amicitiae concordia principalis, ut episcopali ordinatione permissa populos Galliarum, quos limes Gothicae sortis incluserit, teneamus ex fide, etsi non tenemus ex foedere. memor nostri esse dignare, domine papa."
+  ],
+  "spanish": [
+    "Que Eurico, rey de los godos, tras quebrantar y disolver el antiguo tratado, defienda o amplíe las fronteras de su reino por el derecho de las armas, no nos está permitido a nosotros, pecadores, acusarlo aquí, ni a vosotros, santos, discutirlo aquí.",
+    "Pero, debo confesarlo, aunque aquel rey godo sea temible por sus fuerzas, me aterra que aceche no tanto a las murallas romanas como a las leyes cristianas. Tanto amarga, según dicen, a su boca y a su corazón la mención del nombre católico que cabe preguntarse si ejerce más el principado de su pueblo o el de su secta.",
+    "Además, poderoso en armas, enérgico de ánimo y vigoroso por su edad, padece este único error: cree que el éxito de sus negociaciones y decisiones se le concede por su religión legítima, cuando en realidad lo alcanza por la fortuna terrenal.",
+    "Por ello, conoced pronto la enfermedad oculta de la comunidad católica, para que os apresuréis a aplicar un remedio manifiesto. Burdeos, Périgueux, Rodez, Limoges, Javols, Eauze, Bazas, Saint-Bertrand-de-Comminges, Auch y un número ya mucho mayor de ciudades, privadas de sus sumos sacerdotes por la muerte de estos, sin que después se hayan nombrado obispos para suceder a los difuntos en sus cargos —por medio de los cuales se proveían los ministerios de órdenes inferiores—, han trazado una extensa frontera de ruina espiritual.",
+    "No hay cuidado alguno en las diócesis y parroquias desoladas. Verías en las iglesias techumbres podridas que se desploman o, arrancados los goznes de las puertas, accesos a las basílicas obstruidos por arbustos espinosos. Verías, por desgracia, a los rebaños no solo echarse en los vestíbulos entreabiertos, sino pacer en los costados herbosos de los altares que verdean. Y ya no hay soledad únicamente en las parroquias rurales: hasta las reuniones de las iglesias urbanas se hacen más escasas.",
+    "¿Qué consuelo queda a los fieles cuando perece no solo la disciplina clerical, sino hasta su memoria? Cuando muere un clérigo, si no recibe mediante una bendición sucesoria un heredero de su dignidad, en aquella iglesia muere el sacerdocio, no el sacerdote. ¿Qué esperanza dirás que queda allí donde el término de un hombre pone fin a la religión?",
+    "Tú ocupas un lugar intermedio entre los santísimos pontífices Leoncio, Fausto y Greco, por ciudad, orden y afecto; por vosotros pasan los males de los tratados, por vosotros se transmiten los pactos y condiciones de ambos reinos. Procurad que esta concordia sea una amistad entre príncipes tal que, permitida la ordenación episcopal, conservemos por la fe a los pueblos de las Galias encerrados dentro de la frontera del dominio godo, aunque no los conservemos por el tratado. Dígnate acordarte de nosotros, señor obispo."
+  ],
+  "note": "La carta de un obispo católico sobre Eurico, rey cristiano homoiano, expresa una percepción confesional y una petición política. Papa es tratamiento episcopal y no indica aquí al obispo de Roma. La fórmula ex fide/ ex foedere separa continuidad religiosa y soberanía política. Es un paralelo de gran utilidad para la construcción de León, aunque posterior a 452. Se omiten varios desarrollos intermedios, indicados por la referencia de selección. Traducción propia, primera versión revisable; cotejo del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-letters-graecus",
+  "reference": "r034",
+  "period": "c. 475 · Clermont y Marsella",
+  "title": "La paz de unos al precio de la libertad de otros",
+  "author": "Sidonio Apolinar",
+  "work": "Epistulae VII.7.1–6 (selección)",
+  "source": "https://la.wikisource.org/wiki/Epistularum_Libri_IX",
+  "sourceLabel": "Epistularum Libri IX · texto latino en Wikisource",
+  "latin": [
+    "siquidem nostri hic nunc est infelicis anguli status, cuius, ut fama confirmat, minus <tristis> fuit sub bello quam sub pace condicio. facta est servitus nostra pretium securitatis alienae.",
+    "Arvernorum, pro dolor, servitus, qui, si prisca replicarentur, audebant se quondam fratres Latio dicere et sanguine ab Iliaco populos computare. si recentia memorabuntur, hi sunt, qui viribus propriis hostium publicorum arma remorati sunt; cui saepe populo Gothus non fuit clauso intra moenia formidini, cum vicissim ipse fieret oppugnatoribus positis intra castra terrori.",
+    "hi sunt, qui sibi adversus vicinorum aciem tam duces fuere quam milites; de quorum tamen sorte certaminum si quid prosperum cessit, vos secunda solata sunt, si quid contrarium, illos adversa fregerunt. illi amore rei publicae Seronatum barbaris provincias propinantem non timuerunt legibus tradere, quem convictum deinceps res publica vix praesumpsit occidere.",
+    "hoccine meruerunt inopia flamma, ferrum pestilentia, pingues caedibus gladii et macri ieiuniis proeliatores? propter huius tam inclitae pacis expectationem avulsas muralibus rimis herbas in cibum traximus, crebro per ignorantiam venenatis graminibus infecti, quae indiscretis foliis sucisque viridantia saepe manus fame concolor legit? pro his tot tantisque devotionis experimentis nostri, quantum audio, facta iactura est?",
+    "pudeat vos, precamur, huius foederis, nec utilis nec decori. per vos legationes meant; vobis primum pax quamquam principe absente non solum tractata reseratur, verum etiam tractanda committitur. veniabilis sit, quaesumus, apud aures vestras veritatis asperitas, cui convicii invidiam dolor eripit.",
+    "parum in commune consulitis; et, cum in concilium convenitis, non tam curae est publicis mederi periculis quam privatis studere fortunis; quod utique saepe diuque facientes iam non primi comprovincialium coepistis esse, sed ultimi.",
+    "sed cur dolori nimio frena laxamus? quin potius ignoscite afflictis nec imputate maerentibus. namque alia regio tradita servitium sperat, Arverna supplicium. sane si medicari nostris ultimis non valetis, saltem hoc efficite prece sedula, ut sanguis vivat, quorum est moritura libertas; parate exulibus terram, capiendis redemptionem, viaticum peregrinaturis. si murus noster aperitur hostibus, non sit clausus vester hospitibus. memor nostri esse dignare, domine papa."
+  ],
+  "spanish": [
+    "Tal es ahora el estado de nuestro desdichado rincón, cuya condición, según confirman los rumores, fue menos triste bajo la guerra que bajo la paz. Nuestra servidumbre se ha convertido en el precio de la seguridad ajena.",
+    "¡La servidumbre de los arvernos, por desgracia! Si se recordasen los tiempos antiguos, ellos se atrevían antaño a llamarse hermanos del Lacio y a contarse entre los pueblos de sangre troyana. Si se recuerdan los sucesos recientes, son quienes con sus propias fuerzas contuvieron las armas de los enemigos públicos. Muchas veces el godo no infundió temor a aquel pueblo encerrado entre sus murallas, mientras este a su vez aterrorizaba a los sitiadores instalados en su campamento.",
+    "Son quienes, ante las huestes de sus vecinos, fueron sus propios generales y soldados; si el resultado de sus combates fue favorable, la prosperidad os consoló a vosotros; si fue adverso, la desgracia los quebrantó a ellos. Por amor a la república no temieron entregar a la justicia a Seronato, que ofrecía las provincias a los bárbaros, y a quien, una vez convicto, la república apenas se atrevió a ejecutar.",
+    "¿Esto merecieron la penuria, el incendio, el hierro, la epidemia, las espadas engordadas por las matanzas y los combatientes enflaquecidos por los ayunos? ¿Por esperar esta paz tan celebrada arrancamos de las grietas de los muros hierbas para comer, intoxicados a menudo por desconocer las plantas venenosas, que, verdes y de hojas y jugos indistinguibles, recogía tantas veces una mano del mismo color por el hambre? ¿A cambio de tantas y tan grandes pruebas de fidelidad se ha hecho, según oigo, el sacrificio de nosotros?",
+    "Avergonzaos, os rogamos, de este tratado, ni útil ni honorable. Por vosotros transitan las embajadas; a vosotros, aun ausente el príncipe, no solo se os revela primero la paz ya negociada, sino que también se os encomienda negociarla. Os rogamos que sea perdonable a vuestros oídos la aspereza de la verdad, a la que el dolor libra del reproche de ser un insulto.",
+    "Consultáis demasiado poco el interés común. Y cuando os reunís en consejo, no os preocupa tanto remediar los peligros públicos como atender a los intereses privados. Al proceder así repetidamente y durante tanto tiempo, habéis empezado a ser no los primeros de vuestros comprovinciales, sino los últimos.",
+    "Pero ¿por qué soltamos las riendas a un dolor excesivo? Antes bien, perdonad a los afligidos y no imputéis culpa a quienes sufren. Pues otra región entregada espera la servidumbre; la arverna, el suplicio. Si no podéis remediar nuestros últimos males, lograd al menos con ruegos diligentes que siga viva la sangre de aquellos cuya libertad va a morir: preparad tierra para los desterrados, rescate para quienes serán cautivos, provisiones para los que partirán. Si nuestra muralla se abre a los enemigos, que la vuestra no esté cerrada a los huéspedes. Dígnate acordarte de nosotros, señor obispo."
+  ],
+  "note": "Greco es obispo de Marsella. Sidonio denuncia la entrega de Auvernia en el acuerdo entre el Imperio y Eurico. Su voz constituye un contrapunto a las narraciones triunfales de la diplomacia: una paz puede ser experimentada como abandono por quienes soportan su coste. La carta no es sobre León ni sobre el Mincio. El suplemento editorial <tristis> se mantiene visible en el original. Se omite el comienzo de §1 y §5. Traducción propia, primera versión revisable; cotejo del aparato crítico pendiente."
 }
 ];
 
