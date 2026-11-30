@@ -1187,6 +1187,142 @@ export const passages = [
     "El emperador León envió a Roma al patricio Antemio y lo constituyó emperador."
   ],
   "note": "La atribución de las cartas de León a Próspero es de especial interés: dicitur y creduntur distinguen una tradición transmitida de una certeza documental. Dictatae puede aludir a la composición textual en el entorno de la cancillería, no a la ausencia de responsabilidad intelectual del papa. No se confunde a Hilario sucesor de León con Hilario de Arlés. El León de 467 es el emperador. La recepción de Calcedonia prolonga la controversia después de 452 y ayuda a contextualizar la voz pública del personaje sin presentar la atribución de autoría como conclusión firme. Traducción propia del latín, primera versión revisable. Contraste selectivo con Migne, PL 51."
+},
+{
+  "id": "sidonius-vii-aetius-avitus",
+  "reference": "r033",
+  "period": "456 · Panegírico de Avito",
+  "title": "Aecio, Avito y los auxiliares escitas",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 230–250",
+  "source": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1851794",
+  "sourceLabel": "Musisque Deoque · texto latino; contraste con Anderson en Wikisource",
+  "latin": [
+    "Aetium interea, Scythico quia saepe duello est\nedoctus, sequeris; qui, quamquam celsus in armis,\nnil sine te gessit, cum plurima tute sine illo.",
+    "Nam post Iuthungos et Norica bella subacto\nvictor Vindelico Belgam, Burgundio quem trux\npresserat, absolvit iunctus tibi. Vincitur illic\ncursu Herulus, Chunus iaculis Francusque natatu,\nSauromata clipeo, Salius pede, falce Gelonus,\nvulnere vel si quis plangit cui Messe feriri est\nac ferro perarasse genas vultuque minaci\nrubra cicatricum vestigia defodisse.",
+    "Inlustri iam tum donatur celsus honore,\nsquameus et rutilis etiamnunc livida cristis\nora gerens vix arma domum sordentia castris\nrettulerat: nova bella iterum pugnamque sub ipsis\niam patriae muris periurus commovet hostis.",
+    "Litorius Scythicos equites tum forte subacto\ncelsus Aremorico Geticum rapiebat in agmen\nper terras, Arverne, tuas; qui proxima quaeque\ndiscursu, flammis, ferro, feritate, rapinis\ndelebant, pacis fallentes nomen inane."
+  ],
+  "spanish": [
+    "Entretanto sigues a Aecio, instruido tantas veces en la guerra escita. Aunque eminente en las armas, nada hizo sin ti, mientras tú hiciste muchísimas cosas sin él.",
+    "Pues, después de las guerras contra los jutungos y en el Nórico, sometido el vindélico, el vencedor, unido a ti, liberó al belga que oprimía el feroz burgundio. Allí se vence al hérulo en la carrera, al huno en el lanzamiento de dardos, al franco en la natación, al sármata con el escudo, al salio a pie, al gelono con la hoz; también en las heridas a aquel que se lamenta y para quien es duelo herirse, surcarse las mejillas con el hierro y grabar en su rostro amenazador las huellas rojas de las cicatrices.",
+    "Ya entonces recibe una ilustre dignidad. Apenas había devuelto a casa las armas ensuciadas en los campamentos, todavía revestido de escamas y con el rostro amoratado bajo los penachos rojizos, cuando el enemigo perjuro suscita nuevas guerras y otro combate junto a las murallas mismas de la patria.",
+    "Litorio, enaltecido por haber sometido a los armoricanos, conducía entonces precipitadamente a los jinetes escitas contra las filas godas por tus tierras, pueblo arverno. Aquellos devastaban cuanto encontraban cerca, con sus correrías, incendios, violencia, hierro y rapiñas, traicionando el vano nombre de la paz."
+  ],
+  "note": "El orador es la Galia personificada. Se sigue la transcripción de Anderson para este tramo; el sentido de Scythico… edoctus y del difícil v. 238 (Messe) exige revisión textual adicional. La superioridad de Avito sobre Aecio es una estrategia de encomio, no un balance imparcial. Scythici designa aquí a los auxiliares de Litorio, comparables con los hunos de Hidacio; Getae son los godos. El contraste entre paz nominal y experiencia provincial permite introducir una perspectiva civil en la obra. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-vii-letter-peace",
+  "reference": "r033",
+  "period": "456 · Panegírico de Avito",
+  "title": "La palabra escrita vence a las armas",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 295–315",
+  "source": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1851794",
+  "sourceLabel": "Musisque Deoque · texto latino; contraste con Anderson en Wikisource",
+  "latin": [
+    "Haec post gesta viri (temet, Styx livida, testor)\nintemerata mihi praefectus iura regebat,\net caput hoc sibimet solitis defessa ruinis\nGallia suscipiens Getica pallebat ab ira.",
+    "Nil prece, nil pretio, nil milite fractus agebat\nAetius; capto terrarum damna patebant\nLitorio; in Rhodanum proprios producere fines\nTheudoridae fixum, nec erat pugnare necesse\nsed migrare Getis. Rabidam trux asperat iram\nvictor; quod sensit Scythicum pro moenibus hostem\nimputat, et nil est gravius, si forsitan umquam\nvincere contingat, trepido.",
+    "Postquam undique nullum\npraesidium ducibusque tuis nil, Roma, relictum est,\nfoedus, Avite, novas; saevum tua pagina regem\nlecta domat; iussisse sat est te quod rogat orbis.\nCredent hoc umquam gentes populique futuri?\nLittera Romani cassat quod, barbare, vincis.",
+    "Iura igitur rexit; namque hoc quoque par fuit, ut tum\nassertor fieret legum qui nunc erit auctor,\nne dandus populis princeps, caput, induperator,\nCaesar et Augustus solum fera proelia nosset."
+  ],
+  "spanish": [
+    "Después de estas hazañas del varón —a ti, lívida Estigia, pongo por testigo—, como prefecto administraba para mí el derecho sin mancilla. La Galia, agotada por sus habituales desastres, al recibirlo como su cabeza palidecía ante la ira goda.",
+    "Aecio, quebrantado, nada conseguía con ruegos, dinero ni soldados. Tras la captura de Litorio se abría la perspectiva de perder territorios. El hijo de Teodorico estaba decidido a extender sus fronteras hasta el Ródano; a los godos no les hacía falta combatir, sino trasladarse. El feroz vencedor exacerba su rabiosa ira: reprocha haber tenido al enemigo escita ante sus murallas, y nada hay más gravoso que un temeroso al que alguna vez le toca vencer.",
+    "Cuando por todas partes faltaba protección y nada quedaba a tus generales, Roma, tú, Avito, renuevas el tratado. Una vez leída, tu carta doma al cruel rey. Basta que tú ordenes aquello que el mundo suplica. ¿Lo creerán alguna vez los pueblos y las generaciones futuras? Una carta de un romano anula lo que tú, bárbaro, conquistas.",
+    "Así administró el derecho: convenía, en efecto, que entonces fuera defensor de las leyes quien ahora habrá de promulgarlas, para que el príncipe, cabeza y comandante que se dará a los pueblos, César y Augusto, no conociera solamente los feroces combates."
+  ],
+  "note": "Theudoridae es un patronímico poético del rey godo, no una identificación inequívoca de su padre histórico. Se adopta la lectura vincis del texto de MQDQ, frente al evidente error de transcripción vineis en Wikisource. El contraste littera/armas es central para la dramaturgia: un documento o una orden adquiere eficacia por la autoridad de quien habla, aunque el episodio no se refiere al encuentro de León. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-vii-attila-gaul",
+  "reference": "r033",
+  "period": "456 · Memoria de 451",
+  "title": "Atila y el catálogo poético de pueblos",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 316–337",
+  "source": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1851794",
+  "sourceLabel": "Musisque Deoque · texto latino; contraste con Anderson en Wikisource",
+  "latin": [
+    "Iam praefecturae perfunctus culmine tandem\nse dederat ruri (numquam tamen otia, numquam\ndesidia imbellis; studiumque et cura quieto\narmorum semper), subito cum rupta tumultu\nbarbaries totas in te transfuderat Arctos,\nGallia.",
+    "Pugnacem Rugum comitante Gelono\nGepida trux sequitur; Scirum Burgundio cogit;\nChunus, Bellonotus, Neurus, Bastarna, Toringus,\nBructerus, ulvosa vel quem Nicer alluit unda\nprorumpit Francus; cecidit cito secta bipenni\nHercynia in lintres et Rhenum texuit alno;\net iam terrificis diffuderat Attila turmis\nin campos se, Belga, tuos.",
+    "Vix liquerat Alpes\nAetius, tenue et rarum sine milite ducens\nrobur in auxiliis, Geticum male credulus agmen\nincassum propriis praesumens adfore castris.",
+    "Nuntius at postquam ductorem perculit, Hunos\n iam prope contemptum propriis in sedibus hostem\nexpectare Getas, versat vagus omnia secum\nconsilia et mentem curarum fluctibus urget.\nTandem nutanti sedit sententia celsum\nexorare virum"
+  ],
+  "spanish": [
+    "Cumplido ya el alto cargo de la prefectura, se había retirado al campo —pero nunca a la inactividad ni a la indolencia ajena a las armas: aun en reposo, siempre lo ocupaba su cuidado—, cuando de pronto la barbarie, desatada en tumulto, volcó sobre ti todo el norte, Galia.",
+    "Al belicoso rugio, acompañado del gelono, lo sigue el feroz gépido; el burgundio arrastra al esciro. Se precipitan el huno, el belonoto, el neuro, el bastarna, el turingio, el brúctero y el franco bañado por las aguas cubiertas de juncos del Nécker. Pronto el bosque Hercinio, derribado, se convirtió en barcas y cubrió el Rin con su madera; Atila ya se había extendido con sus temibles huestes por tus campos, Bélgica.",
+    "Apenas había salido de los Alpes Aecio, que llevaba una fuerza auxiliar débil y escasa, sin soldados, suponiendo en vano, demasiado confiado, que las filas godas acudirían a su campamento.",
+    "Pero cuando hirió al general la noticia de que los godos aguardaban en sus propios territorios a los hunos, enemigo al que ya casi despreciaban, da vueltas indeciso a todos los planes y agita su mente con oleadas de preocupaciones. Por fin, en su vacilación, se decide a suplicar al eminente varón."
+  ],
+  "note": "Catálogo épico, no registro administrativo de la coalición: mezcla etnónimos contemporáneos con nombres heredados de la poesía clásica. El elogio de Avito exige representar a Aecio como insuficiente por sí solo. El texto se detiene dentro del v. 337, antes de la reunión y discurso que continúan en la lectura siguiente. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-vii-aetius-speech",
+  "reference": "r033",
+  "period": "456 · Memoria de 451",
+  "title": "La súplica de Aecio y la mediación de Avito",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina VII, vv. 337–356",
+  "source": "https://open.unive.it/mqdq/testo/testo/ordinata/pf1851794",
+  "sourceLabel": "Musisque Deoque · texto latino; contraste con Anderson en Wikisource",
+  "latin": [
+    "Collectisque omnibus una\nprincipibus coram supplex sic talibus infit:",
+    "Orbis, Avite, salus, cui non nova gloria nunc est\nquod rogat Aetius; voluisti et non nocet hostis;\nvis? prodest. Inclusa tenes tot milia nutu,\net populis Geticis sola est tua gratia limes;\ninfensi semper nobis pacem tibi praestant.\nVictrices, i, prome aquilas; fac, optime, Chunos,\nquorum forte prior fuga nos concusserat olim,\nbis victos prodesse mihi.",
+    "Sic fatur, et ille\npollicitus votum fecit spem. Protinus inde\navolat et famulas in proelia concitat iras.\nIbant pellitae post classica Romula turmae,\nad nomen currente Geta; timet aere vocari\ndirutus, opprobrium, non damnum barbarus horrens.",
+    "Hos ad bella trahit iam tum spes orbis Avitus,\nvel iam privatus vel adhuc. Sic cinnama busto\ncollis Erythraei portans Phoebeius ales\nconcitat omne avium vulgus; famulantia currunt\nagmina, et angustus pennas non explicat aer."
+  ],
+  "spanish": [
+    "Reunidos todos los principales, en su presencia y en actitud suplicante comienza a hablar así:",
+    "Avito, salvación del mundo, para quien no es una gloria nueva lo que Aecio te pide: lo quisiste y el enemigo no hace daño; ¿lo quieres? Nos beneficia. Con un gesto mantienes contenidas tantas multitudes, y para los pueblos godos tu ascendiente es la única frontera. Siempre hostiles a nosotros, a ti te conceden la paz. Ve, saca las águilas victoriosas; haz, excelente amigo, que los hunos, cuya huida anterior quizá nos había sacudido en otro tiempo, vencidos dos veces, me resulten útiles.",
+    "Así habla; y aquel, prometiéndolo, convirtió el deseo en esperanza. Enseguida parte y suscita para la guerra las iras puestas a su servicio. Marchaban las tropas cubiertas de pieles tras las trompetas romanas, acudiendo el godo a su nombre; teme ser llamado mediante una paga, el bárbaro desdeñoso de la deshonra, no de la pérdida.",
+    "A estos conduce a la guerra Avito, ya entonces esperanza del mundo, fuera ya un particular o todavía lo fuese. Así, llevando canela a la pira de la colina eritrea, el ave de Febo congrega a toda la multitud de pájaros: acuden las bandadas a su servicio y el aire, demasiado estrecho, no puede desplegar sus alas."
+  ],
+  "note": "Gratia designa el ascendiente personal de Avito; limes es frontera metafórica. El discurso es una composición poética de Sidonio, no una transcripción de las palabras de Aecio. La construcción prior fuga y el difícil dirutus del v. 351 quedan pendientes de revisión; se conserva la lectura consultada sin convertirla en reconstrucción segura. El símil final recurre al fénix. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-v-majorian-aetius",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "El temor dinástico en torno a Aecio",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina V, vv. 198–211",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson · texto latino transcrito en Wikisource",
+  "latin": [
+    "Parva loquor, quid quod, quotiens tibi bella geruntur,\ndiscipulus, non miles adest? et fingit alumnum:\naemulus econtra spectat, quod viceris odit\net quos vincis amat. Totus dormitat ad istum\nmagnus Alexander, patris quem gloria torsit.",
+    "Quid faciam infelix? Nato quae regna parabo\nexclusa sceptris Geticis, respublica si me\npraeterit et parvus super hoc Gaudentius huius\ncalcatur fatis? Istum iam Gallia laudat\nquodque per Europam est.",
+    "Rigidis hunc abluit undis\nRhenus, Arar, Rhodanus, Mosa, Matrona, Sequana, Ledus,\nClitis, Elaris, Atax, Vacalis; Ligerimque bipenni\nexcisum per frusta bibit, cum bella timentes\ndefendit Turonos, aberas;"
+  ],
+  "spanish": [
+    "Digo poco. ¿Y qué decir de que, cuantas veces libras guerras, te acompaña un discípulo, no un soldado? Y forma a su pupilo. En cambio, la rival contempla, odia que hayas vencido y ama a aquellos a quienes vences. A su lado parece adormecido por completo el gran Alejandro, a quien atormentaba la gloria de su padre.",
+    "¿Qué haré, desdichada? ¿Qué reinos prepararé a mi hijo, excluida de los cetros godos, si la república me deja de lado y, encima, el pequeño Gaudencio es pisoteado por los destinos de este? Ya lo alaban la Galia y cuanto hay en Europa.",
+    "Lo bañan con sus frías aguas el Rin, el Saona, el Ródano, el Mosa, el Marne, el Sena, el Lez, el Clitis, el Elaris, el Aude y el Waal; bebió del Loira cortado en trozos por el hacha cuando defendió a los habitantes de Tours, temerosos de la guerra. Tú estabas ausente."
+  ],
+  "note": "El pasaje forma parte de la recreación retórica de la rivalidad entre Mayoriano y el entorno familiar de Aecio. Gaudencio es hijo de Aecio. La voz femenina del discurso y su caracterización no son prueba de las motivaciones íntimas de la persona histórica. Los hidrónimos menores conservan identificaciones provisionales. Se corrige el error digital vineis por vincis; el contexto anterior y posterior será incorporado en la siguiente tanda. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
+},
+{
+  "id": "sidonius-v-majorian-huns",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "Los pueblos del Danubio al servicio de Roma",
+  "author": "Sidonio Apolinar",
+  "work": "Carmina V, vv. 470–489",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson · texto latino transcrito en Wikisource",
+  "latin": [
+    "Ilicet aggrederis quod nullus tempore nostro\nAugustus potuit: rigidum septemplicis Histri\nagmen in arma rapis. Nam quidquid languidus axis\ncardine Sithonio sub Parrhase parturit Ursa,\nhoc totum tua signa pavet;",
+    "Bastarna, Suebus,\nPannonius, Neurus, Chunus, Geta, Dacus, Halanus,\nBellonotus, Rugus, Burgundio, Vesus, Alites,\nBisalta, Ostrogothus, Procrustes, Sarmata, Moschus\npost aquilas venere tuas; tibi militat omnis\nCaucasus et Scythicae potor Tanaiticus undae.",
+    "Quid faciat fortuna viri? Quascumque minatur,\nhas tremuit iam Roma manus; modo principe sub te\nne metuat prope parva putat, nisi serviat illi\nquod timuit regnante alio.",
+    "Iam castra movebas\net te diversis stipabant milia signis;\nobsequium gens una negat, quae nuper ab Histro\nrettulit indomitum solito truculentior agmen\nquod dominis per bella caret, populoque superbo\nTuldila plectendas in proelia suggerit iras.\nHic tu vix armis positis iterum arma retractas:"
+  ],
+  "spanish": [
+    "Emprendes enseguida lo que ningún augusto de nuestro tiempo pudo hacer: arrastras a las armas al recio contingente del Danubio de siete bocas. Todo cuanto produce el eje lánguido del mundo bajo la Osa parrasia, en el polo sitonio, teme tus enseñas.",
+    "El bastarna, el suevo, el panonio, el neuro, el huno, el geta, el dacio, el alano, el belonoto, el rugio, el burgundio, el veso, el alite, el bisalta, el ostrogodo, el procruste, el sármata y el mosco marcharon tras tus águilas; milita para ti todo el Cáucaso y quien bebe las aguas escitas del Don.",
+    "¿Qué no hará la fortuna de este hombre? Roma ya tembló ante todas las fuerzas con las que ahora amenaza; bajo tu principado considera casi poca cosa dejar de temer, si no se somete a ella aquello que temió cuando reinaba otro.",
+    "Ya levantabas el campamento, rodeado de miles bajo diversas enseñas. Un solo pueblo niega obediencia: hace poco trajo del Danubio un contingente indómito, más feroz que de costumbre porque las guerras lo han dejado sin señores. Tuldila suscita en ese pueblo orgulloso una ira que merece castigo. Entonces, apenas depuestas las armas, vuelves a tomarlas."
+  ],
+  "note": "El catálogo comparte varios nombres con VII.319–328: la inversión retórica convierte a antiguos enemigos en servidores de Roma. No debe interpretarse como lista étnica fiable de unidades militares. Dominis carere puede aludir a la pérdida de jefes tras la disolución de la hegemonía huna; el poeta no identifica expresamente a este pueblo en el pasaje. La continuación, V.490 ss., se reserva para la próxima tanda. Traducción propia en prosa, agrupada por unidades sintácticas; primera versión revisable."
 }
 ];
 
