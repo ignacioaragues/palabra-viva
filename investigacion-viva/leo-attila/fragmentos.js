@@ -1664,6 +1664,29 @@ export const passages = [
     "Más alegre ahora con tan gran príncipe, Roma, antigua madre de los dioses, alza el rostro y abandona tu vergonzoso letargo: he aquí que un príncipe de edad madura hará rejuvenecer a aquella a quien los niños hicieron envejecer. Apenas había terminado de hablar el padre, aplaudieron los dioses y corrió un murmullo por la asamblea. Las hermanas hilaron un tiempo feliz para tus gobiernos, Augusto, y para tu año consular sacaron de sus ruecas edades doradas."
   ],
   "note": "Ugernum corresponde a Beaucaire. El torques militar remite al ritual de aclamación, no a la diadema pontificia. Júpiter cierra su relato; la promesa de recuperar África es propaganda prospectiva, no un hecho cumplido. El pasaje de las Panonias debe leerse con cautela y compararse con Marcelino. Se adopta Vgerni de MQDQ; los dos versos finales se contrastan con Anderson. Traducción propia en prosa, primera versión revisable. Cotejo integral del aparato crítico pendiente."
+},
+{
+  "id": "sidonius-v-majorian-diplomacy",
+  "reference": "r033",
+  "period": "458 · Panegírico de Mayoriano",
+  "title": "La cancillería imperial y la petición de clemencia",
+  "author": "Sidonio Apolinar",
+  "work": "Carmen V, vv. 553–579 (hasta redde animum)",
+  "source": "https://la.wikisource.org/wiki/Carmina_(Sidonius_Apollinaris)",
+  "sourceLabel": "Anderson (1936) · texto latino en Wikisource",
+  "latin": [
+    "Qui tibi praeterea comites quantusque magister\nmilitiae, vestrum post vos qui compulit agmen,\nsed non invitum! dignus cui cederet uni\nSulla acie, genio Fabius, pietate Metellus,\nAppius eloquio, vi Fulvius, arte Camillus,",
+    "si praefecturae quantus moderetur honorem\nvir quaeras, tendit patulos qua Gallia fines,\nvix habuit mores similes cui teste senatu\nin se etiam tractum commiserat Vlpius ensem,\nqui dictat modo iura Getis, sub iudice vestro\npellitus ravum praeconem suspicit hostis.",
+    "quid loquar hic illum qui scrinia sacra gubernat,\nqui, cum civilis dispenset partis habenas,\nsustinet armati curas, interprete sub quo\nflectitur ad vestras gens effera condiciones?\nquid laudare Petrum parvis, temeraria Clio,\nviribus aggrederis? cuius dignatur ab ore\nCaesar in orbe loqui, licet et quaestore diserto\npolleat; attamen hic nuper, placidissime princeps,\nobside percepto nostrae de moenibus urbis\nvisceribus miseris insertum depulit ensem.",
+    "et quia lassatis nimium spes unica rebus\nvenisti, nostris, petimus, succurre ruinis\nLugdunumque tuam, dum praeteris, aspice victor:\notia post nimios poscit te fracta labores.\ncui pacem das, redde animum:"
+  ],
+  "spanish": [
+    "¡Qué compañeros tienes, además, y qué gran maestre de la milicia ha conducido tras de vos vuestro contingente, y no contra su voluntad! Digno de que solo a él cedieran Sila en el combate, Fabio en ingenio, Metelo en piedad, Apio en elocuencia, Fulvio en fuerza y Camilo en habilidad.",
+    "Si preguntas qué gran hombre administra la dignidad de la prefectura allí donde la Galia extiende sus amplias fronteras, apenas hubo otro de costumbres semejantes a aquel a quien Ulpio, ante el testimonio del Senado, había confiado incluso una espada desenvainada contra sí mismo. Ahora dicta leyes a los godos: bajo vuestro juez, el enemigo vestido de pieles alza la vista hacia el pregonero de voz ronca.",
+    "¿Qué diré de quien dirige los archivos sagrados, que, mientras administra las riendas del gobierno civil, sostiene las preocupaciones del hombre armado y, mediante cuya mediación, una nación feroz se inclina a vuestras condiciones? ¿Por qué, temeraria Clío, intentas alabar a Pedro con tus escasas fuerzas? Por su boca se digna César hablar al mundo, aunque dispone también de un cuestor elocuente. Sin embargo, hace poco, príncipe clementísimo, recibido un rehén de las murallas de nuestra ciudad, apartó la espada clavada en nuestras desdichadas entrañas.",
+    "Y puesto que has llegado como única esperanza para una situación demasiado fatigada, te rogamos que socorras nuestras ruinas y, al pasar, vencedor, mires a tu Lyon: quebrantada tras trabajos excesivos, te pide reposo. Devuelve el ánimo a aquella a quien das la paz."
+  ],
+  "note": "Los scrinia sacra pertenecen a la administración imperial, no a la cancillería pontificia. El mediador y Pedro aparecen en el elogio de los funcionarios de Mayoriano: el emperador puede hablar por la boca de otro. El poeta pasa del encomio a la petición en favor de Lyon, de modo que el discurso de alabanza funciona también como negociación. El corte termina en la primera parte de v. 579; no se traduce el símil agrícola siguiente. Traducción propia en prosa, primera versión revisable."
 }
 ];
 
