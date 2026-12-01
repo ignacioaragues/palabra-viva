@@ -14,6 +14,7 @@ const INVENTORY_CATEGORIES=slug==='volver-a-buscarte'?[
  ['premio','Theatre503 · ganadoras','Lecturas comparativas del certamen.'],
  ['teatro','Biblioteca teatral','Teatro especulativo, duelo y representación.'],
  ['mito','Orfeo y Eurídice','Fuentes clásicas y relecturas.'],
+ ['poesia','Poesía · voz y lenguaje','Libros de poesía: ritmo, imágenes, musicalidad, amor, pérdida, memoria y extrañamiento.'],
  ['ficcion','Narrativa especulativa','Identidad, resurrección y mundos artificiales.'],
  ['cine','Cine y televisión','Referencias audiovisuales y análisis comparativo.'],
  ['filosofia','Filosofía y ética','Identidad, mortalidad, realidad y consentimiento.'],
@@ -39,7 +40,7 @@ const INVENTORY_CATEGORIES=slug==='volver-a-buscarte'?[
  ['recursos','Informes, preprints y recursos','Documentos institucionales y trabajos con otros formatos.']
 ];
 const categoryMeta=new Map(INVENTORY_CATEGORIES.map(([id,title,description])=>[id,{title,description}]));
-const openInventoryGroups=new Set(slug==='volver-a-buscarte'?['manuscritos','premio','teatro']:slug==='el-carpintero'?['manuscritos','fuentes','teatro']:['manuscritos','araxes-fundamentos']);
+const openInventoryGroups=new Set(slug==='volver-a-buscarte'?['manuscritos','premio','teatro','poesia']:slug==='el-carpintero'?['manuscritos','fuentes','teatro']:['manuscritos','araxes-fundamentos']);
 const openDocumentGroups=new Set(['manuscritos']);
 const PRIORITIES=[['baja','Baja'],['media','Media'],['alta','Alta']];
 function categoryOf(item){
