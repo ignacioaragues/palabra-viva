@@ -72,7 +72,7 @@ function itemTitle(item){
 
 function filterItems(){
  const q=$('inventory-search').value.toLowerCase().trim(),state=$('inventory-state').value,prio=$('inventory-priority').checked;
- return catalog.filter(item=>(!q||[item.title,item.label,item.author,item.description,item.cat].join(' ').toLowerCase().includes(q))&&
+ return catalog.filter(item=>(!q||[item.title,item.label,item.author,item.description,item.cat,...(slug==='volver-a-buscarte'?[item.theatre?.synopsis,item.theatre?.application]:[])].join(' ').toLowerCase().includes(q))&&
   (state==='all'||currentStatus(item)===state)&&(!prio||priorityFor(item)==='alta'));
 }
 function groupedItems(items){return INVENTORY_CATEGORIES.map(([id,title,description])=>({id,title,description,items:items.filter(e=>categoryOf(e)===id)})).filter(g=>g.items.length)}
@@ -145,17 +145,17 @@ function createItem(entry){
  card.dataset.status=currentStatus(entry);
  card.dataset.itemId=entry.id;
  const top=element('div','study-item-top');
- const label=entry.kind==='texto-propio'?'MANUSCRITO · VERSIÓN WEB':entry.kind==='dossier-araxes'?'PROTOCOLO ARAXES':['el-carpintero','volver-a-buscarte'].includes(slug)&&entry.sub?entry.sub.toUpperCase():'LECTURA BIBLIOGRÁFICA';
+ const label=entry.kind==='texto-propio'?(slug==='volver-a-buscarte'?'DOCUMENTO DE INVESTIGACIÓN':'MANUSCRITO · VERSIÓN WEB'):entry.kind==='dossier-araxes'?'PROTOCOLO ARAXES':['el-carpintero','volver-a-buscarte'].includes(slug)&&entry.sub?entry.sub.toUpperCase():'LECTURA BIBLIOGRÁFICA';
  top.append(element('span','study-inventory-kind',label),priorityButtons(entry));card.append(top);
  const heading=element('h3','',itemTitle(entry));card.append(heading);
  if(entry.kind==='referencia')card.append(element('p','',entry.label||''));
  else card.append(element('p','',entry.description||''));
- if(['el-carpintero','volver-a-buscarte'].includes(slug)&&entry.kind!=='texto-propio'){
+ if(slug==='volver-a-buscarte'||(slug==='el-carpintero'&&entry.kind!=='texto-propio')){
   const byline=[entry.author,entry.year].filter(Boolean).join(' · ');
   if(byline)heading.after(element('p','study-reference-byline',byline));
   const detail=entry.theatre;
   if(detail||entry.why||entry.access){const box=element('details','study-reference-details');box.append(element('summary','','Ver ficha de lectura ↓'));
-   for(const [label,value] of [['Sinopsis',detail?.synopsis],['Pasajes o escenas',detail?.scenes],['Técnica',detail?.technique],[slug==='volver-a-buscarte'?'Interés para la investigación':'Aplicación a El carpintero',detail?.application||entry.why],['Acceso / estado de verificación',entry.access]]){if(!value)continue;box.append(element('strong','',label),element('p','',value));}card.append(box);}
+   for(const [label,value] of [[slug==='volver-a-buscarte'?'De qué trata':'Sinopsis',detail?.synopsis],['Pasajes o escenas',detail?.scenes],['Técnica',detail?.technique],[slug==='volver-a-buscarte'?'Por qué leerla':'Aplicación a El carpintero',detail?.application||entry.why],['Acceso / estado de verificación',entry.access]]){if(!value)continue;box.append(element('strong','',label),element('p','',value));}card.append(box);}
  }
  const controls=element('div','study-inventory-actions');
  const status=element('select');status.setAttribute('aria-label','Estado de lectura de '+itemTitle(entry));
