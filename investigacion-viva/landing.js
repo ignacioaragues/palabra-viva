@@ -45,7 +45,8 @@ const DOSSIER_AREAS={
   'estados-con-aura':'historia',
   'garay':'literatura',
   'el-carpintero':'literatura',
-  'volver-a-buscarte':'literatura'
+  'volver-a-buscarte':'literatura',
+  'la-bifurcacion':'literatura'
 };
 const areaFor=item=>PROJECT_AREAS.some(([id])=>id===item.area)?item.area:(DOSSIER_AREAS[item.slug]||'otros');
 function fillAreaOptions(select,value='otros'){
@@ -191,7 +192,7 @@ function shiftProject(id,delta){
 function linkFor(item){
   // Nunca abrir rutas creadas por usuarios: solo slugs permitidos por la app.
   if(!dossierRows.some(d=>d.slug===item.slug))return '';
-  const allowed=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte'];
+  const allowed=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte','la-bifurcacion'];
   return allowed.includes(item.slug)?'./'+item.slug+'/':'';
 }
 function renderIndex(){
@@ -477,6 +478,8 @@ function showProjects(rows){
       ? 'Ocho lecciones y una biblioteca de fuentes para estudiar la alquimia histórica.'
       : item.slug==='el-carpintero'
       ? 'Georg Elser, conciencia individual y dramaturgia del interrogatorio.'
+      : item.slug==='la-bifurcacion'
+      ? 'Cuaderno de dramaturgia: decisiones, cine y formas narrativas alternativas.'
       : item.slug==='volver-a-buscarte'
       ? 'Teatro especulativo, mito de Orfeo, identidad, memoria y representación.'
       : 'Cuaderno de investigación privado.';
@@ -504,7 +507,7 @@ function showProjects(rows){
     }
     const action=document.createElement('a');action.className='primary';
     // No cargar rutas arbitrarias desde la base de datos.
-    action.href=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte'].includes(item.slug)?'./'+item.slug+'/':'./';
+    action.href=['leo-attila','universales-cosmicos','privilegio-actualidad','estados-con-aura','garay','alquimia','el-carpintero','volver-a-buscarte','la-bifurcacion'].includes(item.slug)?'./'+item.slug+'/':'./';
     action.append('Abrir proyecto ');
     const icon=document.createElement('span');icon.textContent='→';action.append(icon);
     if(preview)card.append(info,preview,action);
