@@ -492,7 +492,9 @@ function showProjects(rows){
       'estados-con-aura':['estados-con-aura-grabado.webp','Grabado de una ciudad amurallada de inspiración histórica'],
       'alquimia':['alquimia-portada.svg','Horno alquímico, crisol y recipientes de vidrio'],
       'el-carpintero':['el-carpintero.svg','Grabado de una mesa y dos sillas'],
-      'garay':['garay-portada.svg','Retrato del protagonista de Garay en un paisaje nevado']
+      'garay':['garay-portada.svg','Retrato del protagonista de Garay en un paisaje nevado'],
+      'la-bifurcacion':['la-bifurcacion.webp','Grabado de un hombre en un andén frente a dos vías que se bifurcan'],
+      'volver-a-buscarte':['volver-a-buscarte.svg','Grabado de dos figuras entre cortinas']
     };
     if (artwork[item.slug]) {
       preview=document.createElement('img');
